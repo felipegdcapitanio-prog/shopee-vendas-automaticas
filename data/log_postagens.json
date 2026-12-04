@@ -135934,5 +135934,16 @@
     "ok": false,
     "error": "<urlopen error [Errno 104] Connection reset by peer>",
     "ts": 1796388021
+  },
+  {
+    "itemId": 23797386225,
+    "ok": false,
+    "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}",
+    "ts": 1796388620
+  },
+  {
+    "itemId": 58259403968,
+    "ok": true,
+    "ts": 1796388624
   }
 ]
