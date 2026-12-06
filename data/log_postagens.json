@@ -139214,5 +139214,16 @@
     "itemId": 58252534925,
     "ok": true,
     "ts": 1796565627
+  },
+  {
+    "itemId": 23797386225,
+    "ok": false,
+    "error": "<urlopen error [Errno 101] Network is unreachable>",
+    "ts": 1796566237
+  },
+  {
+    "itemId": 23298301842,
+    "ok": true,
+    "ts": 1796566241
   }
 ]
