@@ -142985,5 +142985,17 @@
     "itemId": 22894786269,
     "ok": true,
     "ts": 1796773222
+  },
+  {
+    "itemId": 23797386225,
+    "ok": false,
+    "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}",
+    "ts": 1796773818
+  },
+  {
+    "itemId": 53804197822,
+    "ok": false,
+    "error": "<urlopen error [Errno 101] Network is unreachable>",
+    "ts": 1796773841
   }
 ]
