@@ -143588,5 +143588,16 @@
     "ok": false,
     "error": "<urlopen error [Errno 104] Connection reset by peer>",
     "ts": 1796805636
+  },
+  {
+    "itemId": 23797386225,
+    "ok": false,
+    "error": "<urlopen error [Errno 104] Connection reset by peer>",
+    "ts": 1796806218
+  },
+  {
+    "itemId": 22894849815,
+    "ok": true,
+    "ts": 1796806222
   }
 ]
