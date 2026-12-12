@@ -147798,5 +147798,11 @@
     "itemId": 21197523093,
     "ok": true,
     "ts": 1797078019
+  },
+  {
+    "itemId": 24066580690,
+    "ok": false,
+    "error": "<urlopen error [Errno 104] Connection reset by peer>",
+    "ts": 1797078625
   }
 ]
