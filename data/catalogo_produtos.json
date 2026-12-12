@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796954906,
+  "generated_at": 1797040806,
   "products": [
     {
       "niche": "Beleza & Skincare",
@@ -87,7 +87,7 @@
       "priceMax": "12.5",
       "discountRate": 79,
       "commissionRate": 0.09,
-      "sales": 1819,
+      "sales": 1779,
       "ratingStar": "5",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-825a3-mrjmp9omb8xta9",
       "offerLink": "https://s.shopee.com.br/9V3iZuoYnR"
@@ -161,11 +161,11 @@
       "niche": "Beleza & Skincare",
       "itemId": 27620799823,
       "productName": "[OFFICIAL] Numbuzin No.9 NAD+ Bio Lifting-sil Essence 50ml / 30ml",
-      "priceMin": "95.97",
-      "priceMax": "129.98",
-      "discountRate": 71,
+      "priceMin": "91.12",
+      "priceMax": "123.46",
+      "discountRate": 72,
       "commissionRate": 0.23,
-      "sales": 3081,
+      "sales": 3044,
       "ratingStar": "5",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259c-mwatfyn54lqca3",
       "offerLink": "https://s.shopee.com.br/7fc4OXvXVu"
@@ -173,12 +173,12 @@
     {
       "niche": "Beleza & Skincare",
       "itemId": 29564832567,
-      "productName": "Medicube PDRN Pink Peptide Serum 10ml 30ml / Ultra Light PDRN Pink Peptide Serum 30ml",
-      "priceMin": "45.49",
+      "productName": "Medicube PDRN Pink Peptide Serum 30ml / Ultra Light 30ml / Mini 10ml / Refill 50ml",
+      "priceMin": "45.5",
       "priceMax": "124.97",
       "discountRate": 71,
       "commissionRate": 0.23,
-      "sales": 2067,
+      "sales": 2011,
       "ratingStar": "5",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8259g-mrfasnpryjus9a",
       "offerLink": "https://s.shopee.com.br/60TqPU1stg"
@@ -204,7 +204,7 @@
       "priceMax": "19.99",
       "discountRate": 70,
       "commissionRate": 0.18,
-      "sales": 487,
+      "sales": 476,
       "ratingStar": "4.6",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lo-mt7siskz1blxfb",
       "offerLink": "https://s.shopee.com.br/W8trNiox3"
@@ -224,13 +224,26 @@
     },
     {
       "niche": "Beleza & Skincare",
+      "itemId": 47453711016,
+      "productName": " Botax Creme de Colágeno para Rosto e Pescoço, Hidratante Firmador com Ácido Hialurônico, Creme Noturno Potencializador",
+      "priceMin": "26.81",
+      "priceMax": "26.81",
+      "discountRate": 81,
+      "commissionRate": 0.09,
+      "sales": 141,
+      "ratingStar": "4.7",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259d-mv01toiup2py57",
+      "offerLink": "https://s.shopee.com.br/7Afnncba73"
+    },
+    {
+      "niche": "Beleza & Skincare",
       "itemId": 58266177953,
       "productName": "Hidrabene Sérum Facial GHK-Cu Peptídeo de Cobre – Firmeza e Densidade 700 Nano Peptídeos",
       "priceMin": "79.9",
       "priceMax": "199.8",
       "discountRate": 67,
       "commissionRate": 0.13,
-      "sales": 3095,
+      "sales": 3092,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mul5tmdl5eyob2",
       "offerLink": "https://s.shopee.com.br/5VXZoZ3muX"
@@ -243,23 +256,10 @@
       "priceMax": "239.9",
       "discountRate": 67,
       "commissionRate": 0.13,
-      "sales": 1717,
+      "sales": 1679,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
       "offerLink": "https://s.shopee.com.br/7pvUaquuAx"
-    },
-    {
-      "niche": "Beleza & Skincare",
-      "itemId": 47453711016,
-      "productName": " Botax Creme de Colágeno para Rosto e Pescoço, Hidratante Firmador com Ácido Hialurônico, Creme Noturno Potencializador",
-      "priceMin": "27.59",
-      "priceMax": "27.59",
-      "discountRate": 80,
-      "commissionRate": 0.09,
-      "sales": 150,
-      "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259d-mv01toiup2py57",
-      "offerLink": "https://s.shopee.com.br/7Afnncba73"
     },
     {
       "niche": "Beleza & Skincare",
@@ -295,7 +295,7 @@
       "priceMax": "131.97",
       "discountRate": 61,
       "commissionRate": 0.23,
-      "sales": 1564,
+      "sales": 1526,
       "ratingStar": "5",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-823qx-mp98g129uwaob3",
       "offerLink": "https://s.shopee.com.br/AUwFlkkklj"
@@ -347,23 +347,10 @@
       "priceMax": "3.49",
       "discountRate": 63,
       "commissionRate": 0.13,
-      "sales": 44205,
+      "sales": 35717,
       "ratingStar": "5",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8258w-mrv26l1j53igaa",
-      "offerLink": "https://s.shopee.com.br/114Vu9MkPm"
-    },
-    {
-      "niche": "Beleza & Skincare",
-      "itemId": 18797740621,
-      "productName": "Linha Completa Puro Leite OU Esfoliante Corporal OU Hidratante Corporal OU Sabonete Facial - TÁ LINDA",
-      "priceMin": "22.99",
-      "priceMax": "39.99",
-      "discountRate": 62,
-      "commissionRate": 0.15,
-      "sales": 514,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqgpoim71yio71",
-      "offerLink": "https://s.shopee.com.br/1W1R3Df0vP"
+      "offerLink": "https://s.shopee.com.br/2qWqDxTOTE"
     },
     {
       "niche": "Beleza & Skincare",
@@ -393,13 +380,26 @@
     },
     {
       "niche": "Beleza & Skincare",
+      "itemId": 18797740621,
+      "productName": "Linha Completa Puro Leite OU Esfoliante Corporal OU Hidratante Corporal OU Sabonete Facial - TÁ LINDA",
+      "priceMin": "22.99",
+      "priceMax": "39.99",
+      "discountRate": 62,
+      "commissionRate": 0.15,
+      "sales": 489,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mqgpoim71yio71",
+      "offerLink": "https://s.shopee.com.br/1W1R3Df0vP"
+    },
+    {
+      "niche": "Beleza & Skincare",
       "itemId": 20098271687,
       "productName": "Tiras de Banho de Silicone Esfoliante de Corpo Prática",
       "priceMin": "11.99",
       "priceMax": "19.99",
       "discountRate": 60,
       "commissionRate": 0.18,
-      "sales": 1418,
+      "sales": 1462,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lt-mugginkhuayo03",
       "offerLink": "https://s.shopee.com.br/gSK3giBc2"
@@ -471,19 +471,6 @@
     },
     {
       "niche": "Beleza & Skincare",
-      "itemId": 23099869803,
-      "productName": "Kit Clareador Facial Completo Hidrabene – Sabonete, Sérum Multicorretivo, Hidratante e Protetor Solar FPS 70",
-      "priceMin": "99.9",
-      "priceMax": "249.9",
-      "discountRate": 58,
-      "commissionRate": 0.13,
-      "sales": 5472,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mw0f8rnpi22q6e",
-      "offerLink": "https://s.shopee.com.br/7KzDzvwoBo"
-    },
-    {
-      "niche": "Beleza & Skincare",
       "itemId": 23599023847,
       "productName": "Creme Hidratante Anti-Idade SIMU | Reduz Rugas e Linhas Finas | Rejuvenescimento Facial",
       "priceMin": "24.99",
@@ -536,19 +523,6 @@
     },
     {
       "niche": "Beleza & Skincare",
-      "itemId": 58264684239,
-      "productName": "Kit Hidrabene Clareador Skincare Clareador Facial: Sabonete, Protetor 70 FPS e Sérum Multicorretivo",
-      "priceMin": "71.16",
-      "priceMax": "170.91",
-      "discountRate": 56,
-      "commissionRate": 0.13,
-      "sales": 12089,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvoyqqp7u5tt80",
-      "offerLink": "https://s.shopee.com.br/6fjXChzLXc"
-    },
-    {
-      "niche": "Beleza & Skincare",
       "itemId": 14192241081,
       "productName": "Creme do Pedreiro 500g  para Pé Ressecado Pele Aspera Creme de Ureia 240g  Hidratante Corporal",
       "priceMin": "14.99",
@@ -588,13 +562,26 @@
     },
     {
       "niche": "Beleza & Skincare",
+      "itemId": 24066580690,
+      "productName": "Corretivo Líquido Nude Matte De Alta Cobertura Hidratante De Longa Duração À Prova D'água",
+      "priceMin": "10.47",
+      "priceMax": "20.74",
+      "discountRate": 54,
+      "commissionRate": 0.1,
+      "sales": 699,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134301-7rcez-lr9ih1isg84q57",
+      "offerLink": "https://s.shopee.com.br/8AYKzSXm4t"
+    },
+    {
+      "niche": "Beleza & Skincare",
       "itemId": 58261454900,
       "productName": "Creme Facial Firmador Anti-Rugas Anti-idade Efeito Lifting para Rosto e Pescoço 50g",
       "priceMin": "38.99",
       "priceMax": "38.99",
       "discountRate": 61,
       "commissionRate": 0.08,
-      "sales": 304,
+      "sales": 308,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-msz8rb3j0zrab0",
       "offerLink": "https://s.shopee.com.br/5VXZoYhvUd"
@@ -624,19 +611,6 @@
       "ratingStar": "5",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134301-8260u-mj9nkfgbry0z65",
       "offerLink": "https://s.shopee.com.br/9peHmCUs4K"
-    },
-    {
-      "niche": "Beleza & Skincare",
-      "itemId": 24066580690,
-      "productName": "Corretivo Líquido Nude Matte De Alta Cobertura Hidratante De Longa Duração À Prova D'água",
-      "priceMin": "10.95",
-      "priceMax": "24.33",
-      "discountRate": 53,
-      "commissionRate": 0.1,
-      "sales": 718,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134301-7rcez-lr9ih1isg84q57",
-      "offerLink": "https://s.shopee.com.br/8AYKzSXm4t"
     },
     {
       "niche": "Beleza & Skincare",
@@ -679,6 +653,32 @@
     },
     {
       "niche": "Beleza & Skincare",
+      "itemId": 23099869803,
+      "productName": "Kit Clareador Facial Completo Hidrabene – Sabonete, Sérum Multicorretivo, Hidratante e Protetor Solar FPS 70",
+      "priceMin": "99.9",
+      "priceMax": "99.9",
+      "discountRate": 50,
+      "commissionRate": 0.13,
+      "sales": 5567,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mvw0hp87x98g67",
+      "offerLink": "https://s.shopee.com.br/7KzDzvwoBo"
+    },
+    {
+      "niche": "Beleza & Skincare",
+      "itemId": 49453471492,
+      "productName": "Zero Pore Soft Focus Primer E Base 30ml Miss Natural Hidratante BB Cream Efeito De Descrição Do Produto : Dissolve",
+      "priceMin": "23.99",
+      "priceMax": "39.99",
+      "discountRate": 55,
+      "commissionRate": 0.12,
+      "sales": 351,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwl5zt051te86c",
+      "offerLink": "https://s.shopee.com.br/7KzDzvawm2"
+    },
+    {
+      "niche": "Beleza & Skincare",
       "itemId": 17629654053,
       "productName": "Máscara Ultra Hidratante Desmaia Cabelo Forever Liss 200g",
       "priceMin": "20.9",
@@ -689,19 +689,6 @@
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5ef8yjq65ao52",
       "offerLink": "https://s.shopee.com.br/2BEiNGzKdO"
-    },
-    {
-      "niche": "Beleza & Skincare",
-      "itemId": 49453471492,
-      "productName": "Zero Pore Soft Focus Primer E Base 30ml Miss Natural Hidratante BB Cream Efeito De Descrição Do Produto : Dissolve",
-      "priceMin": "23.99",
-      "priceMax": "39.99",
-      "discountRate": 55,
-      "commissionRate": 0.12,
-      "sales": 346,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mw52zuxophcb40",
-      "offerLink": "https://s.shopee.com.br/7KzDzvawm2"
     },
     {
       "niche": "Beleza & Skincare",
@@ -750,7 +737,7 @@
       "priceMax": "21.54",
       "discountRate": 49,
       "commissionRate": 0.11,
-      "sales": 459,
+      "sales": 440,
       "ratingStar": "4.6",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82598-mtkotrnh55hfc3",
       "offerLink": "https://s.shopee.com.br/AAJPN8QA1L"
@@ -763,7 +750,7 @@
       "priceMax": "49.13",
       "discountRate": 46,
       "commissionRate": 0.13,
-      "sales": 675,
+      "sales": 648,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823qi-mp4ma36x59fy9d",
       "offerLink": "https://s.shopee.com.br/2VtyF3bCtV"
@@ -835,26 +822,13 @@
     },
     {
       "niche": "Beleza & Skincare",
-      "itemId": 53961908887,
-      "productName": "Retinol Coreano Creme Para Os Olhos De Cuidados Faciais Hidratação Profunda Envelhecimento Seco Facial Hidratante Essênc",
-      "priceMin": "13.34",
-      "priceMax": "25.76",
-      "discountRate": 46,
-      "commissionRate": 0.11,
-      "sales": 3749,
-      "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823rl-mp0hnprni77m39",
-      "offerLink": "https://s.shopee.com.br/AAJKKQD3mu"
-    },
-    {
-      "niche": "Beleza & Skincare",
       "itemId": 22195089880,
       "productName": "Retinol Creme Facial Anti-Envelhecimento Coreano Hidratante Anti-idade para Rosto Firmeza Lapace 30g",
       "priceMin": "28.54",
       "priceMax": "38.54",
       "discountRate": 45,
       "commissionRate": 0.13,
-      "sales": 489,
+      "sales": 495,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a1-mq4cmm8xleyp46",
       "offerLink": "https://s.shopee.com.br/9fN8mDS42G"
@@ -874,6 +848,19 @@
     },
     {
       "niche": "Beleza & Skincare",
+      "itemId": 58251481510,
+      "productName": "Esfoliante Corpo e Rosto Skincare 500g/Clareador Auxilia no Clareamento da Pele - Laborene",
+      "priceMin": "19.99",
+      "priceMax": "30.9",
+      "discountRate": 44,
+      "commissionRate": 0.13,
+      "sales": 2054,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mo8cghvvvqpu81",
+      "offerLink": "https://s.shopee.com.br/9zzzAq8efj"
+    },
+    {
+      "niche": "Beleza & Skincare",
       "itemId": 23092858185,
       "productName": "Creme Clareador Caro Light IMPORTADO/ 300ml Lightning Beauty CREAM Feminino Axilas Virilha Joelhos Cotovelos Rosto",
       "priceMin": "46.99",
@@ -884,19 +871,6 @@
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7kcdu7q3nn35",
       "offerLink": "https://s.shopee.com.br/40hgLSeO5I"
-    },
-    {
-      "niche": "Beleza & Skincare",
-      "itemId": 58252760721,
-      "productName": "Kit Banho Premium Corpo e Rosto Sabonete 200ml, Esfoliante 170g e Hidratante 200ml",
-      "priceMin": "35.99",
-      "priceMax": "49.99",
-      "discountRate": 55,
-      "commissionRate": 0.11,
-      "sales": 172,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mvx4iduu6hhc00",
-      "offerLink": "https://s.shopee.com.br/7VIeCEaJR5"
     },
     {
       "niche": "Beleza & Skincare",
@@ -913,16 +887,16 @@
     },
     {
       "niche": "Beleza & Skincare",
-      "itemId": 58251481510,
-      "productName": "Esfoliante Corpo e Rosto Skincare 500g/Clareador Auxilia no Clareamento da Pele - Laborene",
-      "priceMin": "19.99",
-      "priceMax": "29.99",
-      "discountRate": 43,
-      "commissionRate": 0.13,
-      "sales": 2154,
+      "itemId": 58252760721,
+      "productName": "Kit Presente Sabonete, Esfoliante e Hidratante - Perfuma e Hidrata a Pele",
+      "priceMin": "35.99",
+      "priceMax": "49.99",
+      "discountRate": 55,
+      "commissionRate": 0.11,
+      "sales": 163,
       "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mo8cghvvvqpu81",
-      "offerLink": "https://s.shopee.com.br/9zzzAq8efj"
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mwlf4p01umtf58",
+      "offerLink": "https://s.shopee.com.br/7VIeCEaJR5"
     },
     {
       "niche": "Beleza & Skincare",
@@ -954,14 +928,14 @@
       "niche": "Beleza & Skincare",
       "itemId": 25293647491,
       "productName": "Celimax The Vita A Retinal Shot Tightening Booster 15ml",
-      "priceMin": "136.5",
-      "priceMax": "136.5",
+      "priceMin": "136.49",
+      "priceMax": "136.49",
       "discountRate": 38,
       "commissionRate": 0.26,
-      "sales": 15106,
+      "sales": 14514,
       "ratingStar": "5",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-825ai-mr9pynhmd43k22",
-      "offerLink": "https://s.shopee.com.br/3LT5EaC2Ix"
+      "offerLink": "https://s.shopee.com.br/30qGQGSl8J"
     },
     {
       "niche": "Beleza & Skincare",
@@ -991,19 +965,6 @@
     },
     {
       "niche": "Beleza & Skincare",
-      "itemId": 40669013136,
-      "productName": "Gecomo Base em Bastão Skin Illusion - Hidratante, Leve e de Longa Duração | Base e Corretivo Sem Emenda para um",
-      "priceMin": "25.34",
-      "priceMax": "29.75",
-      "discountRate": 46,
-      "commissionRate": 0.13,
-      "sales": 383,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823p6-mp4n073qbor035",
-      "offerLink": "https://s.shopee.com.br/60TqPTg1Te"
-    },
-    {
-      "niche": "Beleza & Skincare",
       "itemId": 22693100347,
       "productName": "Cetaphil Loção Hidratante Galderma para Pele Normal a Seca 473ml",
       "priceMin": "74.9",
@@ -1014,6 +975,19 @@
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76iiewmty2a16",
       "offerLink": "https://s.shopee.com.br/4fySp2kcvk"
+    },
+    {
+      "niche": "Beleza & Skincare",
+      "itemId": 40669013136,
+      "productName": "Gecomo Base em Bastão Skin Illusion - Hidratante, Leve e de Longa Duração | Base e Corretivo Sem Emenda para um",
+      "priceMin": "25.34",
+      "priceMax": "29.75",
+      "discountRate": 46,
+      "commissionRate": 0.13,
+      "sales": 378,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823p6-mp4n073qbor035",
+      "offerLink": "https://s.shopee.com.br/60TqPTg1Te"
     },
     {
       "niche": "Beleza & Skincare",
@@ -1043,16 +1017,16 @@
     },
     {
       "niche": "Beleza & Skincare",
-      "itemId": 21678240017,
-      "productName": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
-      "priceMin": "41.49",
-      "priceMax": "41.49",
-      "discountRate": 35,
-      "commissionRate": 0.27,
-      "sales": 13659,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
-      "offerLink": "https://s.shopee.com.br/6VQ1xgR1Dq"
+      "itemId": 24812465165,
+      "productName": "Langmanni 12ml Creme Base Corretivo Hidratante-Ilumina O Tom Da Pele , Longa Duração",
+      "priceMin": "14.16",
+      "priceMax": "21.41",
+      "discountRate": 45,
+      "commissionRate": 0.11,
+      "sales": 375,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825zt-mjl7s9zgxn9da1",
+      "offerLink": "https://s.shopee.com.br/9pgYyWRQhJ"
     },
     {
       "niche": "Beleza & Skincare",
@@ -1082,15 +1056,28 @@
     },
     {
       "niche": "Beleza & Skincare",
+      "itemId": 58264684239,
+      "productName": "Kit Hidrabene Clareador Skincare Clareador Facial: Sabonete, Protetor 70 FPS e Sérum Multicorretivo",
+      "priceMin": "79.9",
+      "priceMax": "79.9",
+      "discountRate": 38,
+      "commissionRate": 0.13,
+      "sales": 12089,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mvoyqqp7u5tt80",
+      "offerLink": "https://s.shopee.com.br/7VIfmXBd0C"
+    },
+    {
+      "niche": "Beleza & Skincare",
       "itemId": 26770132777,
       "productName": "Creme Pescoço Colágeno Hidratante Firmador Anti-Idade Cuidado Facial Contorno do Rosto",
       "priceMin": "25.99",
       "priceMax": "25.99",
       "discountRate": 37,
       "commissionRate": 0.15,
-      "sales": 1208,
+      "sales": 1212,
       "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mtektwgo8zyg23",
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwl7mbulvg1x8b",
       "offerLink": "https://s.shopee.com.br/8VBBO4WVOv"
     },
     {
@@ -1101,7 +1088,7 @@
       "priceMax": "27.09",
       "discountRate": 44,
       "commissionRate": 0.13,
-      "sales": 279,
+      "sales": 277,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rauh-ma9o2e1rbaycfb",
       "offerLink": "https://s.shopee.com.br/5qAQDAgeof"
@@ -1127,23 +1114,23 @@
       "priceMax": "38.54",
       "discountRate": 45,
       "commissionRate": 0.15,
-      "sales": 173,
+      "sales": 176,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82598-mrfc20vl20hu62",
       "offerLink": "https://s.shopee.com.br/7fc4OXZg64"
     },
     {
       "niche": "Beleza & Skincare",
-      "itemId": 22494941454,
-      "productName": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
-      "priceMin": "62.86",
-      "priceMax": "62.86",
-      "discountRate": 32,
-      "commissionRate": 0.21,
-      "sales": 12353,
+      "itemId": 21678240017,
+      "productName": "Creme Gel Regenerador Facial Gota de Colágeno Kokeshi 45g",
+      "priceMin": "39.9",
+      "priceMax": "39.9",
+      "discountRate": 30,
+      "commissionRate": 0.27,
+      "sales": 13818,
       "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
-      "offerLink": "https://s.shopee.com.br/6AnBZ4SHtk"
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mrvgs50iy8zr1f",
+      "offerLink": "https://s.shopee.com.br/7fc5yqAzfH"
     },
     {
       "niche": "Beleza & Skincare",
@@ -1162,14 +1149,27 @@
       "niche": "Beleza & Skincare",
       "itemId": 23994387054,
       "productName": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
-      "priceMin": "34.9",
-      "priceMax": "34.9",
+      "priceMin": "39.9",
+      "priceMax": "39.9",
       "discountRate": 30,
       "commissionRate": 0.26,
-      "sales": 9903,
+      "sales": 9654,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
-      "offerLink": "https://s.shopee.com.br/60TlMlSvEj"
+      "offerLink": "https://s.shopee.com.br/7pvWB9AMKI"
+    },
+    {
+      "niche": "Beleza & Skincare",
+      "itemId": 22999553517,
+      "productName": "Protetor Solar Facial L'Oréal Paris Solar Expertise Efeito Make-Up FPS 70 - 30g",
+      "priceMin": "42.9",
+      "priceMax": "42.9",
+      "discountRate": 30,
+      "commissionRate": 0.24,
+      "sales": 12812,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l6-mpjgwmltkzy87b",
+      "offerLink": "https://s.shopee.com.br/7AfpNvCtgE"
     },
     {
       "niche": "Maquiagem",
@@ -1214,14 +1214,14 @@
       "niche": "Maquiagem",
       "itemId": 19199649259,
       "productName": "Lápis De Sobrancelha À Prova D'água, De Longa Duração , Definição Natural , 4 Pontas, Preenche Falhas",
-      "priceMin": "17.9",
+      "priceMin": "17.89",
       "priceMax": "24.08",
-      "discountRate": 80,
+      "discountRate": 82,
       "commissionRate": 0.14,
-      "sales": 1187,
+      "sales": 1246,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mr23r2x91vr8b5",
-      "offerLink": "https://s.shopee.com.br/BVwVngJe9"
+      "offerLink": "https://s.shopee.com.br/7AfpNxpH2t"
     },
     {
       "niche": "Maquiagem",
@@ -1231,7 +1231,7 @@
       "priceMax": "18.39",
       "discountRate": 81,
       "commissionRate": 0.11,
-      "sales": 1765,
+      "sales": 1715,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82596-mv0239hh2yh0dd",
       "offerLink": "https://s.shopee.com.br/gSK3hHNsg"
@@ -1244,7 +1244,7 @@
       "priceMax": "14.44",
       "discountRate": 80,
       "commissionRate": 0.1,
-      "sales": 1295,
+      "sales": 1221,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823qu-mp4n375j6l8sc8",
       "offerLink": "https://s.shopee.com.br/907Rz1kuba"
@@ -1257,7 +1257,7 @@
       "priceMax": "10.69",
       "discountRate": 76,
       "commissionRate": 0.13,
-      "sales": 1319,
+      "sales": 1350,
       "ratingStar": "4.6",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcf1-ltbu078h59krc3",
       "offerLink": "https://s.shopee.com.br/1CdGTJvEc"
@@ -1283,7 +1283,7 @@
       "priceMax": "11.99",
       "discountRate": 70,
       "commissionRate": 0.13,
-      "sales": 9131,
+      "sales": 9323,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m36oq3afyevv79",
       "offerLink": "https://s.shopee.com.br/5fr00txbMk"
@@ -1309,10 +1309,10 @@
       "priceMax": "49.6",
       "discountRate": 69,
       "commissionRate": 0.09,
-      "sales": 669,
+      "sales": 698,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259x-mrjzjjh924g09a",
-      "offerLink": "https://s.shopee.com.br/5fr00uJbHW"
+      "offerLink": "https://s.shopee.com.br/9fNAMYSyAl"
     },
     {
       "niche": "Maquiagem",
@@ -1335,7 +1335,7 @@
       "priceMax": "197.78",
       "discountRate": 69,
       "commissionRate": 0.11,
-      "sales": 452,
+      "sales": 463,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258c-mrgtht5s5slj0f",
       "offerLink": "https://s.shopee.com.br/1CdGTfv7s"
@@ -1368,19 +1368,6 @@
     },
     {
       "niche": "Maquiagem",
-      "itemId": 58263229951,
-      "productName": "Pó Compacto Glass By Ruby Rose com Textura Aveludada para Pele Suave 50g",
-      "priceMin": "13.98",
-      "priceMax": "13.98",
-      "discountRate": 67,
-      "commissionRate": 0.11,
-      "sales": 360,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ge-mpx077bu42ks0c",
-      "offerLink": "https://s.shopee.com.br/AAJPNB2T93"
-    },
-    {
-      "niche": "Maquiagem",
       "itemId": 58251389808,
       "productName": "Espositor de Esmaltes 3/5/7 Andares Organizador de Cosméticos Acrílico Transparente Para Maquiagem Batons Perfumes",
       "priceMin": "27.66",
@@ -1391,6 +1378,19 @@
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8226m-mhswc2irg07717",
       "offerLink": "https://s.shopee.com.br/AUuqjh3Bxu"
+    },
+    {
+      "niche": "Maquiagem",
+      "itemId": 58263229951,
+      "productName": "Pó Compacto Glass By Ruby Rose com Textura Aveludada para Pele Suave 50g",
+      "priceMin": "13.98",
+      "priceMax": "13.98",
+      "discountRate": 67,
+      "commissionRate": 0.11,
+      "sales": 340,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ge-mpx077bu42ks0c",
+      "offerLink": "https://s.shopee.com.br/AAJPNB2T93"
     },
     {
       "niche": "Maquiagem",
@@ -1540,13 +1540,26 @@
       "itemId": 58219729712,
       "productName": "Pó Compacto Aveludado GLASS BY RUBY ROSE",
       "priceMin": "12.91",
-      "priceMax": "14.79",
+      "priceMax": "12.91",
       "discountRate": 71,
       "commissionRate": 0.11,
-      "sales": 83,
+      "sales": 78,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aq-mtxa3jmyoqv9bd",
       "offerLink": "https://s.shopee.com.br/7KzDzyDFtk"
+    },
+    {
+      "niche": "Maquiagem",
+      "itemId": 28878712821,
+      "productName": "Super Rímel , Escova Espiral , À Prova D'água De Suor , Alongamento E Ondulação De Longa Duração",
+      "priceMin": "14.64",
+      "priceMax": "28.5",
+      "discountRate": 56,
+      "commissionRate": 0.13,
+      "sales": 1999,
+      "ratingStar": "4.7",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262j-mjl7sa7o9la80a",
+      "offerLink": "https://s.shopee.com.br/1Li0qwE6AH"
     },
     {
       "niche": "Maquiagem",
@@ -1556,23 +1569,10 @@
       "priceMax": "30.88",
       "discountRate": 57,
       "commissionRate": 0.08,
-      "sales": 724,
+      "sales": 745,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823p4-mpb79qz4jxfzbc",
-      "offerLink": "https://s.shopee.com.br/2BH0tTYhab"
-    },
-    {
-      "niche": "Maquiagem",
-      "itemId": 28878712821,
-      "productName": "Super Rímel , Escova Espiral , À Prova D'água De Suor , Alongamento E Ondulação De Longa Duração",
-      "priceMin": "14.89",
-      "priceMax": "29.47",
-      "discountRate": 55,
-      "commissionRate": 0.13,
-      "sales": 1919,
-      "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262j-mjl7sa7o9la80a",
-      "offerLink": "https://s.shopee.com.br/1Li0qwE6AH"
+      "offerLink": "https://s.shopee.com.br/9AQtldhezL"
     },
     {
       "niche": "Maquiagem",
@@ -1582,7 +1582,7 @@
       "priceMax": "96.99",
       "discountRate": 56,
       "commissionRate": 0.08,
-      "sales": 2255,
+      "sales": 2284,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mw5di42chgxv85",
       "offerLink": "https://s.shopee.com.br/2BH7qTAvTM"
@@ -1656,11 +1656,11 @@
       "niche": "Maquiagem",
       "itemId": 23598937960,
       "productName": "Óleo Labial Rico SACE LADY Batom Ocheal Water-Light Dudu Hidratante E Sem Manchas",
-      "priceMin": "58.99",
-      "priceMax": "76.99",
-      "discountRate": 54,
+      "priceMin": "58.09",
+      "priceMax": "58.09",
+      "discountRate": 55,
       "commissionRate": 0.08,
-      "sales": 3980,
+      "sales": 3864,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mv5gkgvk50xt62",
       "offerLink": "https://s.shopee.com.br/9pgYyXiUHN"
@@ -1738,10 +1738,23 @@
       "priceMax": "69.99",
       "discountRate": 49,
       "commissionRate": 0.13,
-      "sales": 519,
+      "sales": 509,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98r-lmep6t0291d7d8",
       "offerLink": "https://s.shopee.com.br/7VIeCHCcYn"
+    },
+    {
+      "niche": "Maquiagem",
+      "itemId": 23193632217,
+      "productName": "PALETA De Sombers 10 Cores MISS FRANCE Beleza",
+      "priceMin": "19.99",
+      "priceMax": "27.55",
+      "discountRate": 57,
+      "commissionRate": 0.12,
+      "sales": 252,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4t8vxaptls5c2",
+      "offerLink": "https://s.shopee.com.br/AAJPNA3DVB"
     },
     {
       "niche": "Maquiagem",
@@ -1768,19 +1781,6 @@
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rav2-mal7vfxkzytfaa",
       "offerLink": "https://s.shopee.com.br/5foc8ZI7cD"
-    },
-    {
-      "niche": "Maquiagem",
-      "itemId": 23193632217,
-      "productName": "PALETA De Sombers 10 Cores MISS FRANCE Beleza",
-      "priceMin": "19.99",
-      "priceMax": "27.55",
-      "discountRate": 57,
-      "commissionRate": 0.12,
-      "sales": 243,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4t8vxaptls5c2",
-      "offerLink": "https://s.shopee.com.br/AAJPNA3DVB"
     },
     {
       "niche": "Maquiagem",
@@ -1829,7 +1829,7 @@
       "priceMax": "25.9",
       "discountRate": 47,
       "commissionRate": 0.12,
-      "sales": 2244,
+      "sales": 2288,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mpt45yc90etcda",
       "offerLink": "https://s.shopee.com.br/AUwFln1CT9"
@@ -1842,7 +1842,7 @@
       "priceMax": "25.9",
       "discountRate": 47,
       "commissionRate": 0.12,
-      "sales": 853,
+      "sales": 852,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mpt45yc9d1xc98",
       "offerLink": "https://s.shopee.com.br/907Rz26uVy"
@@ -1868,10 +1868,10 @@
       "priceMax": "12.99",
       "discountRate": 48,
       "commissionRate": 0.08,
-      "sales": 2121,
+      "sales": 2365,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134201-23030-oyu0r4heegov9c",
-      "offerLink": "https://s.shopee.com.br/qldJ1dmID"
+      "offerLink": "https://s.shopee.com.br/7pvWBBmjgx"
     },
     {
       "niche": "Maquiagem",
@@ -1881,7 +1881,7 @@
       "priceMax": "21.6",
       "discountRate": 43,
       "commissionRate": 0.23,
-      "sales": 1347,
+      "sales": 1364,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yi-mhzrkuiiob2861",
       "offerLink": "https://s.shopee.com.br/50bJDf0t5s"
@@ -1894,10 +1894,10 @@
       "priceMax": "38.99",
       "discountRate": 50,
       "commissionRate": 0.13,
-      "sales": 372,
+      "sales": 380,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m12mm8dggck305",
-      "offerLink": "https://s.shopee.com.br/6AnGbpHhGf"
+      "offerLink": "https://s.shopee.com.br/AUwHM5PnTy"
     },
     {
       "niche": "Maquiagem",
@@ -1907,7 +1907,7 @@
       "priceMax": "57.86",
       "discountRate": 47,
       "commissionRate": 0.08,
-      "sales": 1557,
+      "sales": 1569,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mr354uv7rx8l6f",
       "offerLink": "https://s.shopee.com.br/80EunBoidQ"
@@ -1920,7 +1920,7 @@
       "priceMax": "76.98",
       "discountRate": 47,
       "commissionRate": 0.08,
-      "sales": 795,
+      "sales": 843,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mw5di42cag3n46",
       "offerLink": "https://s.shopee.com.br/8VBBO78oWp"
@@ -1946,7 +1946,7 @@
       "priceMax": "72.8",
       "discountRate": 51,
       "commissionRate": 0.11,
-      "sales": 322,
+      "sales": 326,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258k-mrsw7zn0sjyeea",
       "offerLink": "https://s.shopee.com.br/6q2xP3F9ub"
@@ -2011,10 +2011,10 @@
       "priceMax": "10.1",
       "discountRate": 45,
       "commissionRate": 0.09,
-      "sales": 2210,
+      "sales": 2098,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134301-7rati-mb3tfn8u2lw132",
-      "offerLink": "https://s.shopee.com.br/9KkBQe7Q2m"
+      "offerLink": "https://s.shopee.com.br/5VXbOtvcQP"
     },
     {
       "niche": "Maquiagem",
@@ -2083,6 +2083,19 @@
     },
     {
       "niche": "Maquiagem",
+      "itemId": 58267173095,
+      "productName": "Caneta Delineadora Olhos Preta Intensa Ruby Rose Glass Ponta Precisa Maquiagem Longa Duração",
+      "priceMin": "18.97",
+      "priceMax": "64.9",
+      "discountRate": 42,
+      "commissionRate": 0.14,
+      "sales": 678,
+      "ratingStar": "5",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwkb8v783lky20",
+      "offerLink": "https://s.shopee.com.br/8fUdAijZ0C"
+    },
+    {
+      "niche": "Maquiagem",
       "itemId": 23995148748,
       "productName": "NOVA BASE STICK FPS 50 - Base em Bastão | Protetor Solar com Cor + Cobertura Alta + Toque Seco + Efeito Matte",
       "priceMin": "69.9",
@@ -2141,10 +2154,10 @@
       "priceMax": "10.99",
       "discountRate": 42,
       "commissionRate": 0.11,
-      "sales": 2459,
+      "sales": 2656,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262f-mjl6qtqfdix0cb",
-      "offerLink": "https://s.shopee.com.br/9fN1pG69Ms"
+      "offerLink": "https://s.shopee.com.br/7KzFaGodho"
     },
     {
       "niche": "Maquiagem",
@@ -2180,7 +2193,7 @@
       "priceMax": "42.32",
       "discountRate": 51,
       "commissionRate": 0.09,
-      "sales": 206,
+      "sales": 202,
       "ratingStar": "4.6",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823rh-mp4l338v0nwrc4",
       "offerLink": "https://s.shopee.com.br/1gKrFXZZkM"
@@ -2219,7 +2232,7 @@
       "priceMax": "47.99",
       "discountRate": 40,
       "commissionRate": 0.11,
-      "sales": 841,
+      "sales": 868,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mtodwvxd3vnm4d",
       "offerLink": "https://s.shopee.com.br/4LLcQRPQKc"
@@ -2232,7 +2245,7 @@
       "priceMax": "29.99",
       "discountRate": 40,
       "commissionRate": 0.11,
-      "sales": 2892,
+      "sales": 2935,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134201-7r98o-mcbvmwwk696314",
       "offerLink": "https://s.shopee.com.br/80EunCAiXg"
@@ -2271,7 +2284,7 @@
       "priceMax": "76.99",
       "discountRate": 40,
       "commissionRate": 0.08,
-      "sales": 1089,
+      "sales": 1154,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lo-mw5enbsosv0g1c",
       "offerLink": "https://s.shopee.com.br/70MNbMEWZe"
@@ -2297,7 +2310,7 @@
       "priceMax": "44.9",
       "discountRate": 34,
       "commissionRate": 0.24,
-      "sales": 2275,
+      "sales": 2286,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mt5jyzj5gvesf1",
       "offerLink": "https://s.shopee.com.br/8fUbaPmBHU"
@@ -2310,7 +2323,7 @@
       "priceMax": "44.9",
       "discountRate": 34,
       "commissionRate": 0.24,
-      "sales": 1889,
+      "sales": 1904,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-mt5lvcg7qhvp5f",
       "offerLink": "https://s.shopee.com.br/8KrlBnnRxW"
@@ -2323,23 +2336,10 @@
       "priceMax": "24.99",
       "discountRate": 38,
       "commissionRate": 0.11,
-      "sales": 702,
+      "sales": 718,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mseaeot54miv1e",
       "offerLink": "https://s.shopee.com.br/7fc4OaBzDq"
-    },
-    {
-      "niche": "Maquiagem",
-      "itemId": 28636541615,
-      "productName": "Protetor Solar + Base 2 Em 1-Corrige O Tom E Controla A Oleosidade Fps50 + 40g",
-      "priceMin": "34.99",
-      "priceMax": "66.98",
-      "discountRate": 38,
-      "commissionRate": 0.1,
-      "sales": 580,
-      "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mu1pchzsnshz93",
-      "offerLink": "https://s.shopee.com.br/2qWodgr8I5"
     },
     {
       "niche": "Moda Feminina",
@@ -2408,13 +2408,26 @@
     },
     {
       "niche": "Moda Feminina",
+      "itemId": 58268255011,
+      "productName": "Shorts Saída De Praia Feminino Tricot Listrado Colorido Com Cordão Roupa Feminina Verão Moda Praia",
+      "priceMin": "29.61",
+      "priceMax": "29.61",
+      "discountRate": 70,
+      "commissionRate": 0.22,
+      "sales": 3609,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mt71ogscsu84c4",
+      "offerLink": "https://s.shopee.com.br/1W1R3GdwIy"
+    },
+    {
+      "niche": "Moda Feminina",
       "itemId": 52660324546,
       "productName": "Blusa Manga 3/4 Feminina Elegante Casual Detalhe em V Moda Evangica Duna Social Básica Várias Cores",
       "priceMin": "27.99",
-      "priceMax": "30.2",
+      "priceMax": "30.6",
       "discountRate": 69,
       "commissionRate": 0.23,
-      "sales": 5951,
+      "sales": 6019,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lo-mo4r6ryw8bgif4",
       "offerLink": "https://s.shopee.com.br/80EunCbb82"
@@ -2427,7 +2440,7 @@
       "priceMax": "24.99",
       "discountRate": 70,
       "commissionRate": 0.17,
-      "sales": 3657,
+      "sales": 3813,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m04irv7zta3rc7",
       "offerLink": "https://s.shopee.com.br/40im1qqpFZ"
@@ -2473,26 +2486,13 @@
     },
     {
       "niche": "Moda Feminina",
-      "itemId": 58268255011,
-      "productName": "Shorts Saída De Praia Feminino Tricot Listrado Colorido Com Cordão Roupa Feminina Verão Moda Praia",
-      "priceMin": "32.9",
-      "priceMax": "32.9",
-      "discountRate": 66,
-      "commissionRate": 0.22,
-      "sales": 3591,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mt71ogscsu84c4",
-      "offerLink": "https://s.shopee.com.br/1W1R3GdwIy"
-    },
-    {
-      "niche": "Moda Feminina",
       "itemId": 42982612738,
       "productName": "Blusa Feminina Gola Polo Ribana Canelada Premium Elegante Casual Estilosa",
-      "priceMin": "28.9",
-      "priceMax": "49.4",
-      "discountRate": 70,
+      "priceMin": "28.99",
+      "priceMax": "48.9",
+      "discountRate": 69,
       "commissionRate": 0.1,
-      "sales": 3644,
+      "sales": 3610,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mqowz34schkx16",
       "offerLink": "https://s.shopee.com.br/2VtyF5wXI6"
@@ -2505,7 +2505,7 @@
       "priceMax": "19.99",
       "discountRate": 67,
       "commissionRate": 0.16,
-      "sales": 4264,
+      "sales": 4293,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztj-mkjrao3naps256",
       "offerLink": "https://s.shopee.com.br/W8trQ49Lm"
@@ -2551,19 +2551,6 @@
     },
     {
       "niche": "Moda Feminina",
-      "itemId": 23093900302,
-      "productName": "Blusa Megan Manga Princesa Tecido Duna TULIPA",
-      "priceMin": "19.99",
-      "priceMax": "55",
-      "discountRate": 64,
-      "commissionRate": 0.17,
-      "sales": 5478,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820lq-mvl1869ko9vma4",
-      "offerLink": "https://s.shopee.com.br/1W1R3G0LJo"
-    },
-    {
-      "niche": "Moda Feminina",
       "itemId": 22999371257,
       "productName": "Kit 3 T-Shirts Oversized Classic Algodão Cléa Store",
       "priceMin": "143.9",
@@ -2596,7 +2583,7 @@
       "priceMax": "66.96",
       "discountRate": 63,
       "commissionRate": 0.18,
-      "sales": 3260,
+      "sales": 3248,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mtsdfy218r294f",
       "offerLink": "https://s.shopee.com.br/30qEq1GYsw"
@@ -2661,7 +2648,7 @@
       "priceMax": "23.39",
       "discountRate": 61,
       "commissionRate": 0.16,
-      "sales": 2124,
+      "sales": 2022,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mlxvxbp0xssk8f",
       "offerLink": "https://s.shopee.com.br/4B2CE9qBua"
@@ -2720,19 +2707,6 @@
     },
     {
       "niche": "Moda Feminina",
-      "itemId": 50559340138,
-      "productName": "Short Feminino Plus Size Linho Bermuda Cintura Alta GG G1 G2 G3 Com Bolsos Casual Conforto Verão",
-      "priceMin": "31.2",
-      "priceMax": "31.2",
-      "discountRate": 61,
-      "commissionRate": 0.08,
-      "sales": 5565,
-      "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnd7p59c5tdt8c",
-      "offerLink": "https://s.shopee.com.br/9zzzAt7a3R"
-    },
-    {
-      "niche": "Moda Feminina",
       "itemId": 23593725770,
       "productName": "Body Bory Decote QUADRADO Forrado Bori Basico",
       "priceMin": "16.99",
@@ -2752,7 +2726,7 @@
       "priceMax": "49.9",
       "discountRate": 60,
       "commissionRate": 0.1,
-      "sales": 6937,
+      "sales": 6914,
       "ratingStar": "4.6",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mrtiq43gmuit3e",
       "offerLink": "https://s.shopee.com.br/8AYKzWEYls"
@@ -2785,6 +2759,32 @@
     },
     {
       "niche": "Moda Feminina",
+      "itemId": 50559340138,
+      "productName": "Short Feminino Plus Size Linho Bermuda Cintura Alta GG G1 G2 G3 Com Bolsos Casual Conforto Verão",
+      "priceMin": "32.2",
+      "priceMax": "32.2",
+      "discountRate": 60,
+      "commissionRate": 0.08,
+      "sales": 5691,
+      "ratingStar": "4.7",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnd7p59c5tdt8c",
+      "offerLink": "https://s.shopee.com.br/9zzzAt7a3R"
+    },
+    {
+      "niche": "Moda Feminina",
+      "itemId": 21299595782,
+      "productName": "Conjunto Blusa Regata e Short Saia com Cinto Plus Size Conjuntinho Feminino",
+      "priceMin": "52.9",
+      "priceMax": "56.9",
+      "discountRate": 56,
+      "commissionRate": 0.17,
+      "sales": 2970,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m60j4ru5w9dx90",
+      "offerLink": "https://s.shopee.com.br/BW3Sp4weh"
+    },
+    {
+      "niche": "Moda Feminina",
       "itemId": 21599079416,
       "productName": "Conjunto Segunda Pele Térmica Flanelado Frio Intenso Preto Proteção Uv+50 Masculino Feminino Unissex",
       "priceMin": "29.9",
@@ -2795,6 +2795,19 @@
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lp13p35xhqad4d",
       "offerLink": "https://s.shopee.com.br/19oKe8cKZ"
+    },
+    {
+      "niche": "Moda Feminina",
+      "itemId": 23093900302,
+      "productName": "Blusa Megan Manga Princesa Tecido Duna TULIPA",
+      "priceMin": "24.99",
+      "priceMax": "55",
+      "discountRate": 55,
+      "commissionRate": 0.17,
+      "sales": 5531,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820lq-mvl1869ko9vma4",
+      "offerLink": "https://s.shopee.com.br/1W1R3G0LJo"
     },
     {
       "niche": "Moda Feminina",
@@ -2811,42 +2824,16 @@
     },
     {
       "niche": "Moda Feminina",
-      "itemId": 21299595782,
-      "productName": "Conjunto Blusa Regata e Short Saia com Cinto Plus Size Conjuntinho Feminino",
-      "priceMin": "56.9",
-      "priceMax": "56.9",
-      "discountRate": 53,
-      "commissionRate": 0.17,
-      "sales": 2868,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m60j4ru5w9dx90",
-      "offerLink": "https://s.shopee.com.br/BW3Sp4weh"
-    },
-    {
-      "niche": "Moda Feminina",
       "itemId": 57252461095,
       "productName": "Kit 4 ou 2 Short Feminino Anagua Segunda Pele Segura Barriga Não Marca Indicado Roupa Roupas Adulto",
       "priceMin": "21.99",
       "priceMax": "35.98",
       "discountRate": 56,
       "commissionRate": 0.08,
-      "sales": 4791,
+      "sales": 5019,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7sgvi5gxjtgaf",
       "offerLink": "https://s.shopee.com.br/gSK3jh6zl"
-    },
-    {
-      "niche": "Moda Feminina",
-      "itemId": 40276461675,
-      "productName": "Vestido Feminino Midi Rodado Evangélico Detalhes de Botão Blazer Fake Casual Elegante Manga Bufante Malha Canelada",
-      "priceMin": "55",
-      "priceMax": "55",
-      "discountRate": 54,
-      "commissionRate": 0.13,
-      "sales": 4554,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjssnlzv2ux282",
-      "offerLink": "https://s.shopee.com.br/9fMwaq9Gny"
     },
     {
       "niche": "Moda Feminina",
@@ -2941,19 +2928,6 @@
     },
     {
       "niche": "Moda Feminina",
-      "itemId": 23799421883,
-      "productName": "Short Plus Size Feminino Alfaiataria Elegante Botão Coberto Elastico  Moda Casual Verão Moda Plus Size Short",
-      "priceMin": "26.99",
-      "priceMax": "34.99",
-      "discountRate": 52,
-      "commissionRate": 0.1,
-      "sales": 3936,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mmjslovesxs610",
-      "offerLink": "https://s.shopee.com.br/9KkINfA7PF"
-    },
-    {
-      "niche": "Moda Feminina",
       "itemId": 22893688758,
       "productName": "KIT 03 - Baby Tee Feminina - Blusa Slim Fit Manga Curta - Blusa Compressão",
       "priceMin": "44.99",
@@ -2999,10 +2973,10 @@
       "priceMax": "29.98",
       "discountRate": 51,
       "commissionRate": 0.09,
-      "sales": 2165,
+      "sales": 2349,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-moy2awmu97gj17",
-      "offerLink": "https://s.shopee.com.br/2VttCOEEW2"
+      "offerLink": "https://s.shopee.com.br/4LLe0mm3Kz"
     },
     {
       "niche": "Moda Feminina",
@@ -3012,7 +2986,7 @@
       "priceMax": "52.95",
       "discountRate": 50,
       "commissionRate": 0.11,
-      "sales": 3593,
+      "sales": 3622,
       "ratingStar": "4.6",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mn8n4mhy64uc40",
       "offerLink": "https://s.shopee.com.br/4qHt1NneYm"
@@ -3038,7 +3012,7 @@
       "priceMax": "54.97",
       "discountRate": 51,
       "commissionRate": 0.08,
-      "sales": 2420,
+      "sales": 2442,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261e-mkslp8xl6vwkd2",
       "offerLink": "https://s.shopee.com.br/5AujQ08JUR"
@@ -3055,6 +3029,19 @@
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnknon9m8edr46",
       "offerLink": "https://s.shopee.com.br/9zygdEEQ3c"
+    },
+    {
+      "niche": "Moda Feminina",
+      "itemId": 23799421883,
+      "productName": "Short Plus Size Feminino Alfaiataria Elegante Botão Coberto Elastico  Moda Casual Verão Moda Plus Size Short",
+      "priceMin": "27.99",
+      "priceMax": "34.99",
+      "discountRate": 50,
+      "commissionRate": 0.1,
+      "sales": 3930,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mmjslovesxs610",
+      "offerLink": "https://s.shopee.com.br/9KkINfA7PF"
     },
     {
       "niche": "Moda Feminina",
@@ -3099,11 +3086,11 @@
       "niche": "Moda Feminina",
       "itemId": 23193518683,
       "productName": "Bermuda Modeladora Anágua Cinta Short Feminino Modelador Alta Compressão Reduz Medidas pos parto",
-      "priceMin": "20.96",
-      "priceMax": "25.94",
+      "priceMin": "20.99",
+      "priceMax": "25.99",
       "discountRate": 48,
       "commissionRate": 0.15,
-      "sales": 6999,
+      "sales": 7235,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m29x89by72l25f",
       "offerLink": "https://s.shopee.com.br/7pvUauFpRm"
@@ -3168,7 +3155,7 @@
       "priceMax": "54.95",
       "discountRate": 45,
       "commissionRate": 0.17,
-      "sales": 5589,
+      "sales": 5552,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjughleg1zwic3",
       "offerLink": "https://s.shopee.com.br/8VBBO7Zh77"
@@ -3190,14 +3177,14 @@
       "niche": "Moda Feminina",
       "itemId": 44221756147,
       "productName": "Vestido Feminino Sem Manga Midi Elegante Soltinho Casual Festa Linho Premium",
-      "priceMin": "69.9",
-      "priceMax": "69.9",
+      "priceMin": "69.79",
+      "priceMax": "69.79",
       "discountRate": 46,
       "commissionRate": 0.11,
-      "sales": 2979,
+      "sales": 3285,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mw0fo1qpn9c316",
-      "offerLink": "https://s.shopee.com.br/1W1ErpeMNd"
+      "offerLink": "https://s.shopee.com.br/qllqKZj69"
     },
     {
       "niche": "Moda Feminina",
@@ -3227,6 +3214,19 @@
     },
     {
       "niche": "Moda Feminina",
+      "itemId": 58206971837,
+      "productName": "Blusa Feminina Gola Alta Assimétrica  Frente Única Com Renda Bata sofisticada Elegante Tendência Inverno",
+      "priceMin": "39",
+      "priceMax": "42",
+      "discountRate": 44,
+      "commissionRate": 0.17,
+      "sales": 2008,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mmila337jo5c94",
+      "offerLink": "https://s.shopee.com.br/5LEBCciFJ5"
+    },
+    {
+      "niche": "Moda Feminina",
       "itemId": 23998943440,
       "productName": "Vestido Feminino Curto Estampado Com Alça De Regulagem e Elastex",
       "priceMin": "38.99",
@@ -3240,26 +3240,13 @@
     },
     {
       "niche": "Moda Feminina",
-      "itemId": 58265732157,
-      "productName": "Blusa Feminina Cropped Top Halter Frente Única Costas Nua Suplex",
-      "priceMin": "22.99",
-      "priceMax": "39.9",
-      "discountRate": 43,
-      "commissionRate": 0.18,
-      "sales": 2265,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mrklwegrgq9x5d",
-      "offerLink": "https://s.shopee.com.br/LpOcPMTuZ"
-    },
-    {
-      "niche": "Moda Feminina",
       "itemId": 58206364649,
       "productName": "Blusa Regata Alcinha Casual Verão Confortável Suplex Poliamida Com Forro",
       "priceMin": "18.65",
       "priceMax": "21.95",
       "discountRate": 45,
       "commissionRate": 0.11,
-      "sales": 5572,
+      "sales": 5547,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mrgp2tovku115a",
       "offerLink": "https://s.shopee.com.br/8KrlBoaKS4"
@@ -3337,7 +3324,7 @@
       "priceMax": "28.99",
       "discountRate": 40,
       "commissionRate": 0.2,
-      "sales": 4804,
+      "sales": 4993,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mmqva92gkirr28",
       "offerLink": "https://s.shopee.com.br/1Li0qx0yen"
@@ -3350,7 +3337,7 @@
       "priceMax": "79.99",
       "discountRate": 43,
       "commissionRate": 0.11,
-      "sales": 4027,
+      "sales": 4189,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6lnpjrx2x137",
       "offerLink": "https://s.shopee.com.br/7pvUatyA4h"
@@ -3363,23 +3350,10 @@
       "priceMax": "36.58",
       "discountRate": 41,
       "commissionRate": 0.1601,
-      "sales": 3011,
+      "sales": 2944,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmm114w01dt6a",
       "offerLink": "https://s.shopee.com.br/2BH7qTxny0"
-    },
-    {
-      "niche": "Moda Feminina",
-      "itemId": 58206971837,
-      "productName": "Blusa Feminina Gola Alta Assimétrica  Frente Única Com Renda Bata sofisticada Elegante Tendência Inverno",
-      "priceMin": "42",
-      "priceMax": "42.7",
-      "discountRate": 40,
-      "commissionRate": 0.17,
-      "sales": 1971,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mmila337jo5c94",
-      "offerLink": "https://s.shopee.com.br/BVyQ6N7FU"
     },
     {
       "niche": "Moda Feminina",
@@ -3402,10 +3376,23 @@
       "priceMax": "89.4",
       "discountRate": 40,
       "commissionRate": 0.16,
-      "sales": 4152,
+      "sales": 4226,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfahmhaufpc6e2",
       "offerLink": "https://s.shopee.com.br/4qHt1OnBBX"
+    },
+    {
+      "niche": "Moda Feminina",
+      "itemId": 23494759005,
+      "productName": "Camiseta Feminina Poderosas - Camisetão Levinho de Treino Algoão Premium",
+      "priceMin": "19.9",
+      "priceMax": "29.9",
+      "discountRate": 40,
+      "commissionRate": 0.13,
+      "sales": 4273,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mqq0z7tlwcg1ab",
+      "offerLink": "https://s.shopee.com.br/4fySp4oHtl"
     },
     {
       "niche": "Moda Feminina",
@@ -3480,7 +3467,7 @@
       "priceMax": "23",
       "discountRate": 38,
       "commissionRate": 0.13,
-      "sales": 5321,
+      "sales": 5505,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvcy-lhnklv4pvnawd5",
       "offerLink": "https://s.shopee.com.br/1qeHRscfd4"
@@ -3493,36 +3480,49 @@
       "priceMax": "52.9",
       "discountRate": 38,
       "commissionRate": 0.09,
-      "sales": 5502,
+      "sales": 5556,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261i-mkb5a24w7zlz6d",
       "offerLink": "https://s.shopee.com.br/9fN8mH8qjL"
     },
     {
       "niche": "Moda Feminina",
-      "itemId": 23494759005,
-      "productName": "Camiseta Feminina Poderosas - Camisetão Levinho de Treino Algoão Premium",
-      "priceMin": "21.9",
-      "priceMax": "26.9",
-      "discountRate": 33,
-      "commissionRate": 0.13,
-      "sales": 4243,
+      "itemId": 29042426965,
+      "productName": "Vestido Midi Linho Feminino Elegante Casual Alfaiataria Bolsos Laterais Atemporal",
+      "priceMin": "62.9",
+      "priceMax": "69.99",
+      "discountRate": 37,
+      "commissionRate": 0.11,
+      "sales": 5755,
       "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mqq0z7tlwcg1ab",
-      "offerLink": "https://s.shopee.com.br/4fySp4oHtl"
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnn3ubx5q1og78",
+      "offerLink": "https://s.shopee.com.br/3LT6ovQD1M"
+    },
+    {
+      "niche": "Moda Feminina",
+      "itemId": 22892923302,
+      "productName": "Scarpin Feminino Shekinah Bico Fino Salto Bloco Grosso Noiva Casamento",
+      "priceMin": "69.73",
+      "priceMax": "79.99",
+      "discountRate": 34,
+      "commissionRate": 0.13,
+      "sales": 3744,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-msk80zc2xjpg6c",
+      "offerLink": "https://s.shopee.com.br/W8trR3fyj"
     },
     {
       "niche": "Calçados",
       "itemId": 58204543063,
       "productName": "Combo 1,2 e 3 Pares Chinelo Feminino Casual Leve Antiderrapante Confortável",
-      "priceMin": "15.9",
+      "priceMin": "15.89",
       "priceMax": "31.9",
       "discountRate": 82,
       "commissionRate": 0.13,
-      "sales": 4578,
+      "sales": 4678,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztf-ml1zdh9onnr6dc",
-      "offerLink": "https://s.shopee.com.br/9pgYybCD92"
+      "offerLink": "https://s.shopee.com.br/80EwNXKUWU"
     },
     {
       "niche": "Calçados",
@@ -3584,10 +3584,10 @@
       "priceMax": "34.99",
       "discountRate": 74,
       "commissionRate": 0.08,
-      "sales": 2795,
+      "sales": 2756,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjipn5aiikuef0",
-      "offerLink": "https://s.shopee.com.br/5LE9cKTLH5"
+      "offerLink": "https://s.shopee.com.br/907TZNGgUa"
     },
     {
       "niche": "Calçados",
@@ -3646,13 +3646,13 @@
       "itemId": 41881390443,
       "productName": "Sapatilha Infantil Menina Batizado Branca Daminha Festa Casamento Confortável Antiderrapante Leve Feminina 20 ao 34",
       "priceMin": "29.9",
-      "priceMax": "49.9",
+      "priceMax": "44.9",
       "discountRate": 70,
       "commissionRate": 0.11,
-      "sales": 2570,
+      "sales": 2595,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820l5-mpscfmvj9y4hcf",
-      "offerLink": "https://s.shopee.com.br/3VmTgJggaO"
+      "offerLink": "https://s.shopee.com.br/907TZNYcx4"
     },
     {
       "niche": "Calçados",
@@ -3877,19 +3877,6 @@
     },
     {
       "niche": "Calçados",
-      "itemId": 22994434861,
-      "productName": "Tamanco Feminino Chinelo Idoso Ortopédico Macio Esporão Massageador Leve e Confotável Várias Cores",
-      "priceMin": "31.99",
-      "priceMax": "31.99",
-      "discountRate": 60,
-      "commissionRate": 0.15,
-      "sales": 2336,
-      "ratingStar": "4.4",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ij-mf0n1hrw7fv0ff",
-      "offerLink": "https://s.shopee.com.br/9zzzAuBZo3"
-    },
-    {
-      "niche": "Calçados",
       "itemId": 58264778705,
       "productName": "Chinelo Preto Feminino Pedraria Confortável e Macio Pedrarias E Metal Elegância Para O Seu Verão",
       "priceMin": "24.31",
@@ -3909,10 +3896,10 @@
       "priceMax": "79.59",
       "discountRate": 60,
       "commissionRate": 0.13,
-      "sales": 7211,
+      "sales": 7400,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbsaq93mmr3b3c",
-      "offerLink": "https://s.shopee.com.br/5qAQDFRRG8"
+      "offerLink": "https://s.shopee.com.br/1gKsptibN6"
     },
     {
       "niche": "Calçados",
@@ -4007,29 +3994,16 @@
     },
     {
       "niche": "Calçados",
-      "itemId": 23295067569,
-      "productName": "Sandalia Rasteirinha Feminina Glitter X Cruzada Chinelo Slide Confortável Casual Leve Moda Verão",
-      "priceMin": "32.75",
-      "priceMax": "39.95",
-      "discountRate": 59,
-      "commissionRate": 0.08,
-      "sales": 8127,
-      "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mqgm5w9cn4001e",
-      "offerLink": "https://s.shopee.com.br/5VXZodShw6"
-    },
-    {
-      "niche": "Calçados",
       "itemId": 22299360941,
       "productName": "Sapatilha Feminina Slingback Bico Fino Sapato Moda Mule 6773",
       "priceMin": "69.35",
       "priceMax": "69.35",
       "discountRate": 57,
       "commissionRate": 0.13,
-      "sales": 1406,
+      "sales": 1451,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkawyxilvwn6b0",
-      "offerLink": "https://s.shopee.com.br/5LE7rgZhs5"
+      "offerLink": "https://s.shopee.com.br/7AfpO0fbg3"
     },
     {
       "niche": "Calçados",
@@ -4134,6 +4108,19 @@
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjj7whhr045f82",
       "offerLink": "https://s.shopee.com.br/3VkfTgn295"
+    },
+    {
+      "niche": "Calçados",
+      "itemId": 22994434861,
+      "productName": "Tamanco Feminino Chinelo Idoso Ortopédico Macio Esporão Massageador Leve e Confotável Várias Cores",
+      "priceMin": "36.99",
+      "priceMax": "36.99",
+      "discountRate": 54,
+      "commissionRate": 0.15,
+      "sales": 2294,
+      "ratingStar": "4.4",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ij-mf0n1hrw7fv0ff",
+      "offerLink": "https://s.shopee.com.br/8VBCySIaVZ"
     },
     {
       "niche": "Calçados",
@@ -4345,6 +4332,19 @@
     },
     {
       "niche": "Calçados",
+      "itemId": 23295067569,
+      "productName": "Sandalia Rasteirinha Feminina Glitter X Cruzada Chinelo Slide Confortável Casual Leve Moda Verão",
+      "priceMin": "39.95",
+      "priceMax": "39.95",
+      "discountRate": 50,
+      "commissionRate": 0.08,
+      "sales": 8310,
+      "ratingStar": "4.7",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mqgm5w9cn4001e",
+      "offerLink": "https://s.shopee.com.br/1W1SdajEi7"
+    },
+    {
+      "niche": "Calçados",
       "itemId": 22299455857,
       "productName": "Bota Coturno Adventure Feminino Tênis Cano Curto Preto Rosa do 33 ao 40",
       "priceMin": "59.99",
@@ -4407,19 +4407,6 @@
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mibmwu7womirc8",
       "offerLink": "https://s.shopee.com.br/1134PEWhm9"
-    },
-    {
-      "niche": "Calçados",
-      "itemId": 21297578652,
-      "productName": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
-      "priceMin": "32",
-      "priceMax": "44",
-      "discountRate": 45,
-      "commissionRate": 0.18,
-      "sales": 7000,
-      "ratingStar": "4.6",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
-      "offerLink": "https://s.shopee.com.br/7KzE00LjDH"
     },
     {
       "niche": "Calçados",
@@ -4488,6 +4475,19 @@
     },
     {
       "niche": "Calçados",
+      "itemId": 40360368378,
+      "productName": "Sandalia Slide Feminina Ortopedica Palmilha Anatômica e Estilo Casual",
+      "priceMin": "88.35",
+      "priceMax": "99.9",
+      "discountRate": 44,
+      "commissionRate": 0.11,
+      "sales": 4593,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mptaumkcjc3nfc",
+      "offerLink": "https://s.shopee.com.br/8AYKzXa9fD"
+    },
+    {
+      "niche": "Calçados",
       "itemId": 23893575195,
       "productName": "Kit 12 Pares Meia Sapatilha Invisível Unissex Atacado Cores Mescladas / Preto / Branco",
       "priceMin": "15.65",
@@ -4501,19 +4501,6 @@
     },
     {
       "niche": "Calçados",
-      "itemId": 40360368378,
-      "productName": "Sandalia Slide Feminina Ortopedica Palmilha Anatômica e Estilo Casual",
-      "priceMin": "88.35",
-      "priceMax": "99.9",
-      "discountRate": 44,
-      "commissionRate": 0.1,
-      "sales": 4423,
-      "ratingStar": "5",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mptaumkcjc3nfc",
-      "offerLink": "https://s.shopee.com.br/8AYKzXa9fD"
-    },
-    {
-      "niche": "Calçados",
       "itemId": 58255889770,
       "productName": "Bota feminina de salto em camurça elegante e confortável",
       "priceMin": "47.46",
@@ -4524,6 +4511,19 @@
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-ml6o8iq1hpfqa8",
       "offerLink": "https://s.shopee.com.br/5LE9cL6SUA"
+    },
+    {
+      "niche": "Calçados",
+      "itemId": 21297578652,
+      "productName": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
+      "priceMin": "38",
+      "priceMax": "49",
+      "discountRate": 41,
+      "commissionRate": 0.18,
+      "sales": 6940,
+      "ratingStar": "4.6",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
+      "offerLink": "https://s.shopee.com.br/1BOcEykVNp"
     },
     {
       "niche": "Calçados",
@@ -4598,10 +4598,10 @@
       "priceMax": "34.99",
       "discountRate": 40,
       "commissionRate": 0.15,
-      "sales": 1879,
+      "sales": 1861,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820md-muy33a0p19mr6d",
-      "offerLink": "https://s.shopee.com.br/5fr00wjfjw"
+      "offerLink": "https://s.shopee.com.br/7fc5yv06bz"
     },
     {
       "niche": "Calçados",
@@ -4663,10 +4663,10 @@
       "priceMax": "48.9",
       "discountRate": 40,
       "commissionRate": 0.08,
-      "sales": 2128,
+      "sales": 2235,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgdm6kea2tj874",
-      "offerLink": "https://s.shopee.com.br/7pvSqHQBnO"
+      "offerLink": "https://s.shopee.com.br/5LEBCdmaOW"
     },
     {
       "niche": "Calçados",
@@ -4676,10 +4676,10 @@
       "priceMax": "47.94",
       "discountRate": 40,
       "commissionRate": 0.08,
-      "sales": 2089,
+      "sales": 2107,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257u-mqbvss8r4f0ie7",
-      "offerLink": "https://s.shopee.com.br/3qPK4vfPuU"
+      "offerLink": "https://s.shopee.com.br/9KkJxzXMHA"
     },
     {
       "niche": "Decoração de Casa",
@@ -4738,13 +4738,13 @@
       "itemId": 56956388310,
       "productName": "Porta Ovos Geladeira 20 a 30 Ovos Dispenser Rolante 4 Andares Organizador de Ovos Branco Plástico",
       "priceMin": "13.96",
-      "priceMax": "27.92",
+      "priceMax": "27.9",
       "discountRate": 77,
       "commissionRate": 0.1,
-      "sales": 7395,
+      "sales": 8033,
       "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820li-mojqsmvf1w5f0e",
-      "offerLink": "https://s.shopee.com.br/7Kz1oc3opV"
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82582-mwjc3zy3n2me4c",
+      "offerLink": "https://s.shopee.com.br/2LaZd8xG63"
     },
     {
       "niche": "Decoração de Casa",
@@ -4763,14 +4763,14 @@
       "niche": "Decoração de Casa",
       "itemId": 21797728567,
       "productName": "Arara 4/5 Andares Multiuso c/ Sapateira, Cabideiro e Suporte p/ Roupas, Tênis e Closet Quarto",
-      "priceMin": "41.99",
+      "priceMin": "35.35",
       "priceMax": "45.48",
       "discountRate": 76,
       "commissionRate": 0.09,
-      "sales": 5607,
+      "sales": 5529,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7req6-m8dk5gglfv7k20",
-      "offerLink": "https://s.shopee.com.br/2qWhgiwZRu"
+      "offerLink": "https://s.shopee.com.br/2BH9QpKIRX"
     },
     {
       "niche": "Decoração de Casa",
@@ -4845,10 +4845,10 @@
       "priceMax": "27.98",
       "discountRate": 71,
       "commissionRate": 0.11,
-      "sales": 3233,
+      "sales": 2958,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbks-lnuai947xors77",
-      "offerLink": "https://s.shopee.com.br/8VB6LTuF9t"
+      "offerLink": "https://s.shopee.com.br/LpVFSRHAK"
     },
     {
       "niche": "Decoração de Casa",
@@ -4862,19 +4862,6 @@
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mvm1lczr9af69c",
       "offerLink": "https://s.shopee.com.br/BVyQ8duFw"
-    },
-    {
-      "niche": "Decoração de Casa",
-      "itemId": 22397353238,
-      "productName": "Kit 5 Suporte Organizador de Vassoura Rodo Mop Utensílios de Parede Gancho Multiuso Adesivo Cozinha",
-      "priceMin": "13.98",
-      "priceMax": "13.98",
-      "discountRate": 65,
-      "commissionRate": 0.23,
-      "sales": 3444,
-      "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ao-mtvyz2337if8c6",
-      "offerLink": "https://s.shopee.com.br/AAJDBot25I"
     },
     {
       "niche": "Decoração de Casa",
@@ -4910,10 +4897,10 @@
       "priceMax": "21.49",
       "discountRate": 66,
       "commissionRate": 0.13,
-      "sales": 3979,
+      "sales": 4421,
       "ratingStar": "4.5",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-muczzbyz84jka2",
-      "offerLink": "https://s.shopee.com.br/AUw3aQrlPO"
+      "offerLink": "https://s.shopee.com.br/AUwHM9SAWt"
     },
     {
       "niche": "Decoração de Casa",
@@ -4927,6 +4914,19 @@
       "ratingStar": "4.6",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mszitm3y756v50",
       "offerLink": "https://s.shopee.com.br/9pgTvu36dj"
+    },
+    {
+      "niche": "Decoração de Casa",
+      "itemId": 22397353238,
+      "productName": "Kit 5 Suporte Organizador de Vassoura Rodo Mop Utensílios de Parede Gancho Multiuso Adesivo Cozinha",
+      "priceMin": "14.99",
+      "priceMax": "14.99",
+      "discountRate": 62,
+      "commissionRate": 0.23,
+      "sales": 3448,
+      "ratingStar": "4.7",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ao-mtvyz2337if8c6",
+      "offerLink": "https://s.shopee.com.br/AAJQxXTRCn"
     },
     {
       "niche": "Decoração de Casa",
@@ -4995,42 +4995,16 @@
     },
     {
       "niche": "Decoração de Casa",
-      "itemId": 22897685273,
-      "productName": "Tapete Passadeira Vários Tamanhos Corredor Quarto Sala Beira de Cama Felpudo Peludo",
-      "priceMin": "14.3",
-      "priceMax": "42.9",
-      "discountRate": 64,
-      "commissionRate": 0.13,
-      "sales": 3556,
-      "ratingStar": "4.5",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mtz1sta56j9db6",
-      "offerLink": "https://s.shopee.com.br/7VIeCKtkZ3"
-    },
-    {
-      "niche": "Decoração de Casa",
-      "itemId": 22597699817,
-      "productName": "Tapete Passadeira Corredor Quarto Sala Felpudo Várias Cores E Tamanhos",
-      "priceMin": "14.3",
-      "priceMax": "42.9",
-      "discountRate": 64,
-      "commissionRate": 0.13,
-      "sales": 5711,
-      "ratingStar": "4.4",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mtz1sta57xtt5c",
-      "offerLink": "https://s.shopee.com.br/7Afnniv1Ex"
-    },
-    {
-      "niche": "Decoração de Casa",
       "itemId": 58200459415,
       "productName": "Papel De Parede Premiun Ripado Adesivo Cabeceira Com Faixa Meia Parede Luxo Quarto Casa",
       "priceMin": "13.91",
       "priceMax": "16.92",
       "discountRate": 64,
       "commissionRate": 0.13,
-      "sales": 5588,
+      "sales": 5484,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgtijylwhn9gbb",
-      "offerLink": "https://s.shopee.com.br/7VIXFIenyt"
+      "offerLink": "https://s.shopee.com.br/115C2gOjoO"
     },
     {
       "niche": "Decoração de Casa",
@@ -5066,10 +5040,10 @@
       "priceMax": "73.99",
       "discountRate": 64,
       "commissionRate": 0.09,
-      "sales": 5030,
+      "sales": 4887,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mndneuqbbbwh90",
-      "offerLink": "https://s.shopee.com.br/7Kz72zfRJq"
+      "offerLink": "https://s.shopee.com.br/1W1SdbMpnT"
     },
     {
       "niche": "Decoração de Casa",
@@ -5131,23 +5105,23 @@
       "priceMax": "74.99",
       "discountRate": 63,
       "commissionRate": 0.08,
-      "sales": 4815,
+      "sales": 4992,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mo3px2q6o6bk9d",
-      "offerLink": "https://s.shopee.com.br/6VQ03Sic0n"
+      "offerLink": "https://s.shopee.com.br/1CeqqSXqI"
     },
     {
       "niche": "Decoração de Casa",
       "itemId": 46360468172,
       "productName": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
-      "priceMin": "38.99",
-      "priceMax": "38.99",
-      "discountRate": 61,
+      "priceMin": "39.99",
+      "priceMax": "39.99",
+      "discountRate": 60,
       "commissionRate": 0.13,
-      "sales": 8182,
+      "sales": 8198,
       "ratingStar": "4.5",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
-      "offerLink": "https://s.shopee.com.br/6VPup56zWE"
+      "offerLink": "https://s.shopee.com.br/1W1Sdc0Qmm"
     },
     {
       "niche": "Decoração de Casa",
@@ -5190,29 +5164,29 @@
     },
     {
       "niche": "Decoração de Casa",
+      "itemId": 23194055670,
+      "productName": "Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FREE - Alimentos organizadores de congelador PLASTICOS",
+      "priceMin": "40",
+      "priceMax": "40",
+      "discountRate": 60,
+      "commissionRate": 0.13,
+      "sales": 4866,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mrzweol0dfk5ee",
+      "offerLink": "https://s.shopee.com.br/1qeJ2DzA6s"
+    },
+    {
+      "niche": "Decoração de Casa",
       "itemId": 58257090824,
       "productName": "Kit 4 Capas de Almofada 40x40 Suede Luxo Decorativa para Sofá Sala Quarto Macia com Zíper",
       "priceMin": "32.99",
       "priceMax": "43.9",
       "discountRate": 59,
       "commissionRate": 0.11,
-      "sales": 4037,
+      "sales": 3860,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-mmm1sfjpscna7b",
-      "offerLink": "https://s.shopee.com.br/6L6Zr9jFLk"
-    },
-    {
-      "niche": "Decoração de Casa",
-      "itemId": 23194055670,
-      "productName": "Kit 12 Marmitas Potes 800ml com Travas Laterais BPA FREE - Alimentos organizadores de congelador PLASTICOS",
-      "priceMin": "42",
-      "priceMax": "42",
-      "discountRate": 58,
-      "commissionRate": 0.13,
-      "sales": 5500,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mrzweol0dfk5ee",
-      "offerLink": "https://s.shopee.com.br/5VXNdFAnY4"
+      "offerLink": "https://s.shopee.com.br/W8vRlQdpN"
     },
     {
       "niche": "Decoração de Casa",
@@ -5287,7 +5261,7 @@
       "priceMax": "19.8",
       "discountRate": 58,
       "commissionRate": 0.08,
-      "sales": 5294,
+      "sales": 5555,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98s-llgvn94wb8k602",
       "offerLink": "https://s.shopee.com.br/5VXZoefVEh"
@@ -5326,7 +5300,7 @@
       "priceMax": "36.8",
       "discountRate": 56,
       "commissionRate": 0.08,
-      "sales": 3411,
+      "sales": 3484,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/f0ad9f25dced277a4744202d43c9b780",
       "offerLink": "https://s.shopee.com.br/6fjXCnb3s2"
@@ -5339,7 +5313,7 @@
       "priceMax": "121.99",
       "discountRate": 55,
       "commissionRate": 0.09,
-      "sales": 4802,
+      "sales": 4845,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6mkst7i0k7bad",
       "offerLink": "https://s.shopee.com.br/6L6goBcKXs"
@@ -5356,6 +5330,32 @@
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mo43lb7xnnk066",
       "offerLink": "https://s.shopee.com.br/70KNyKEjm9"
+    },
+    {
+      "niche": "Decoração de Casa",
+      "itemId": 22897685273,
+      "productName": "Tapete Passadeira Vários Tamanhos Corredor Quarto Sala Beira de Cama Felpudo Peludo",
+      "priceMin": "18.9",
+      "priceMax": "59.9",
+      "discountRate": 53,
+      "commissionRate": 0.13,
+      "sales": 3594,
+      "ratingStar": "4.5",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-mtz1sta56j9db6",
+      "offerLink": "https://s.shopee.com.br/BW539RuVL"
+    },
+    {
+      "niche": "Decoração de Casa",
+      "itemId": 22597699817,
+      "productName": "Tapete Passadeira Corredor Quarto Sala Felpudo Várias Cores E Tamanhos",
+      "priceMin": "18.9",
+      "priceMax": "59.9",
+      "discountRate": 53,
+      "commissionRate": 0.13,
+      "sales": 5829,
+      "ratingStar": "4.4",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mtz1sta57xtt5c",
+      "offerLink": "https://s.shopee.com.br/20xjEWKvmU"
     },
     {
       "niche": "Decoração de Casa",
@@ -5398,29 +5398,16 @@
     },
     {
       "niche": "Decoração de Casa",
-      "itemId": 58258562285,
-      "productName": "Suporte Organizador De Ovos Dispenser Para Geladeira Prático Anti-Queda Utensílios De Cozinha Original",
-      "priceMin": "9.48",
-      "priceMax": "36.48",
-      "discountRate": 53,
-      "commissionRate": 0.09,
-      "sales": 7590,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvu-mmvetjba5xq9cb",
-      "offerLink": "https://s.shopee.com.br/60TeEA8tX7"
-    },
-    {
-      "niche": "Decoração de Casa",
       "itemId": 58218940171,
       "productName": "Kit 3/6/9 Enrolador De Fio De Armazenamento De Cozinha Organizador De Cabo De Alimentação Fixo",
       "priceMin": "10",
       "priceMax": "19",
       "discountRate": 53,
       "commissionRate": 0.08,
-      "sales": 2858,
+      "sales": 2352,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-mtihwc4so0e81b",
-      "offerLink": "https://s.shopee.com.br/8KrZ0S00nv"
+      "offerLink": "https://s.shopee.com.br/A000lEU4Xk"
     },
     {
       "niche": "Decoração de Casa",
@@ -5482,10 +5469,23 @@
       "priceMax": "37.99",
       "discountRate": 50,
       "commissionRate": 0.13,
-      "sales": 12322,
+      "sales": 11948,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257w-msmaja7lcjrdf4",
-      "offerLink": "https://s.shopee.com.br/50bCGhoK37"
+      "offerLink": "https://s.shopee.com.br/AUwHM8oZWw"
+    },
+    {
+      "niche": "Decoração de Casa",
+      "itemId": 58258562285,
+      "productName": "Suporte Organizador De Ovos Dispenser Para Geladeira Prático Anti-Queda Utensílios De Cozinha Original",
+      "priceMin": "15.99",
+      "priceMax": "37.49",
+      "discountRate": 51,
+      "commissionRate": 0.09,
+      "sales": 6564,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvu-mmvetjba5xq9cb",
+      "offerLink": "https://s.shopee.com.br/115C2h2Knf"
     },
     {
       "niche": "Decoração de Casa",
@@ -5521,10 +5521,10 @@
       "priceMax": "139.9",
       "discountRate": 49,
       "commissionRate": 0.13,
-      "sales": 7092,
+      "sales": 7190,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mui8rm4lju2r41",
-      "offerLink": "https://s.shopee.com.br/7KzE01uNu0"
+      "offerLink": "https://s.shopee.com.br/1gKspuMCSS"
     },
     {
       "niche": "Decoração de Casa",
@@ -5625,10 +5625,10 @@
       "priceMax": "14.8",
       "discountRate": 45,
       "commissionRate": 0.13,
-      "sales": 6415,
+      "sales": 6115,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1",
-      "offerLink": "https://s.shopee.com.br/4VevfmqE44"
+      "offerLink": "https://s.shopee.com.br/1Li2RJ147l"
     },
     {
       "niche": "Decoração de Casa",
@@ -5668,6 +5668,19 @@
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4yngj1tjlhh5f",
       "offerLink": "https://s.shopee.com.br/AUv1vnc3py"
+    },
+    {
+      "niche": "Decoração de Casa",
+      "itemId": 23192844829,
+      "productName": "Cortina Blackout PVC Diversos tamanhos 100% a Luz",
+      "priceMin": "32.9",
+      "priceMax": "61.9",
+      "discountRate": 45,
+      "commissionRate": 0.13,
+      "sales": 1764,
+      "ratingStar": "4.6",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mr1o3y7yd0xz20",
+      "offerLink": "https://s.shopee.com.br/7VIeCKXtBH"
     },
     {
       "niche": "Decoração de Casa",
@@ -5729,23 +5742,10 @@
       "priceMax": "64.99",
       "discountRate": 45,
       "commissionRate": 0.08,
-      "sales": 4711,
+      "sales": 4698,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ls-mqxytoach9tx55",
-      "offerLink": "https://s.shopee.com.br/6q2lDh5iqS"
-    },
-    {
-      "niche": "Decoração de Casa",
-      "itemId": 23192844829,
-      "productName": "Cortina Blackout PVC Diversos tamanhos 100% a Luz",
-      "priceMin": "34.9",
-      "priceMax": "62.9",
-      "discountRate": 43,
-      "commissionRate": 0.13,
-      "sales": 1798,
-      "ratingStar": "4.6",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mr1o3y7yd0xz20",
-      "offerLink": "https://s.shopee.com.br/7VIeCKXtBH"
+      "offerLink": "https://s.shopee.com.br/8KrmmAaPvG"
     },
     {
       "niche": "Decoração de Casa",
@@ -5817,13 +5817,13 @@
       "itemId": 58255488276,
       "productName": "Painel Ripado autoadesivo 3D 3m x 60cm Grosso Revestimento Amadeirado Madeira Parede Autocolante Quarto Sala",
       "priceMin": "79.8",
-      "priceMax": "79.8",
+      "priceMax": "79.9",
       "discountRate": 43,
       "commissionRate": 0.1,
-      "sales": 3401,
+      "sales": 3143,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81zug-mkwz5xpqeio1dd",
-      "offerLink": "https://s.shopee.com.br/3VmOTwu25y"
+      "offerLink": "https://s.shopee.com.br/907TZNuHZn"
     },
     {
       "niche": "Decoração de Casa",
@@ -5833,10 +5833,10 @@
       "priceMax": "18.4",
       "discountRate": 59,
       "commissionRate": 0.1,
-      "sales": 11,
+      "sales": 12,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261s-mk3dqgrz4hdu58",
-      "offerLink": "https://s.shopee.com.br/30q9nKl7h1"
+      "offerLink": "https://s.shopee.com.br/115C2ggkUQ"
     },
     {
       "niche": "Decoração de Casa",
@@ -5898,23 +5898,23 @@
       "priceMax": "29.9",
       "discountRate": 79,
       "commissionRate": 0.17,
-      "sales": 1047,
+      "sales": 1049,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5enx9tywnua28",
-      "offerLink": "https://s.shopee.com.br/4LLYtbOChr"
+      "offerLink": "https://s.shopee.com.br/60TrztaZs9"
     },
     {
       "niche": "Ferramentas",
       "itemId": 22493876691,
       "productName": "Jogo 10/15 Brocas Diamantadas Serra Copo furar Vidro Granito Ceramica 6 a 50 mm kit ferramentas",
-      "priceMin": "23.59",
-      "priceMax": "38.59",
-      "discountRate": 80,
+      "priceMin": "24.9",
+      "priceMax": "39.99",
+      "discountRate": 79,
       "commissionRate": 0.14,
-      "sales": 1566,
+      "sales": 1733,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82q4qcabtw1a5",
-      "offerLink": "https://s.shopee.com.br/7VIS0xF5wd"
+      "offerLink": "https://s.shopee.com.br/7VIfmfLfEG"
     },
     {
       "niche": "Ferramentas",
@@ -6025,13 +6025,13 @@
       "itemId": 22192884554,
       "productName": "Chave de Impacto Sem Fio 350Nm 3200RPM Kit Completo Com Maleta e Soquetes + 2 Baterias Hagra",
       "priceMin": "140.6",
-      "priceMax": "186.2",
+      "priceMax": "179.55",
       "discountRate": 72,
       "commissionRate": 0.16,
-      "sales": 689,
+      "sales": 807,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lj-mvoxdk92zt3585",
-      "offerLink": "https://s.shopee.com.br/4B202pRmi8"
+      "offerLink": "https://s.shopee.com.br/6VQ8apPTGE"
     },
     {
       "niche": "Ferramentas",
@@ -6041,7 +6041,7 @@
       "priceMax": "39.9",
       "discountRate": 78,
       "commissionRate": 0.13,
-      "sales": 285,
+      "sales": 295,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9sn66h21et51e",
       "offerLink": "https://s.shopee.com.br/qlkG60mc4"
@@ -6054,7 +6054,7 @@
       "priceMax": "35.88",
       "discountRate": 72,
       "commissionRate": 0.09,
-      "sales": 3239,
+      "sales": 3160,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ap-mvh4mklc60hz3f",
       "offerLink": "https://s.shopee.com.br/3g5vdIUPVm"
@@ -6063,14 +6063,14 @@
       "niche": "Ferramentas",
       "itemId": 58251055533,
       "productName": "14pecas jogo de Bits soquete para parafusadeira 5 A 13mm kit de bits sextavado",
-      "priceMin": "19.66",
-      "priceMax": "19.66",
-      "discountRate": 72,
+      "priceMin": "19.99",
+      "priceMax": "19.99",
+      "discountRate": 71,
       "commissionRate": 0.08,
-      "sales": 2115,
+      "sales": 2254,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-ms2zdi1q2bd0c9",
-      "offerLink": "https://s.shopee.com.br/6q2lDjHdIR"
+      "offerLink": "https://s.shopee.com.br/2gDQ1me42G"
     },
     {
       "niche": "Ferramentas",
@@ -6087,29 +6087,16 @@
     },
     {
       "niche": "Ferramentas",
-      "itemId": 23197416358,
-      "productName": "Parafusadeira Furadeira de Impacto Sem Fio 21V Bivolt 110/220V Kit Maleta com 2 Baterias 28 Peças",
-      "priceMin": "135.9",
-      "priceMax": "156.99",
-      "discountRate": 69,
-      "commissionRate": 0.11,
-      "sales": 1440,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mlczxisdlt6sf6",
-      "offerLink": "https://s.shopee.com.br/1qeDv0Xim6"
-    },
-    {
-      "niche": "Ferramentas",
       "itemId": 58217601055,
       "productName": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
       "priceMin": "95.99",
       "priceMax": "95.99",
       "discountRate": 68,
       "commissionRate": 0.13,
-      "sales": 6844,
+      "sales": 7160,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
-      "offerLink": "https://s.shopee.com.br/W8qKYcnTi"
+      "offerLink": "https://s.shopee.com.br/AAJQxYKiPY"
     },
     {
       "niche": "Ferramentas",
@@ -6123,6 +6110,19 @@
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823q2-mp4n8vhxkaof67",
       "offerLink": "https://s.shopee.com.br/9KhWeNSpQh"
+    },
+    {
+      "niche": "Ferramentas",
+      "itemId": 23197416358,
+      "productName": "Parafusadeira Furadeira de Impacto Sem Fio 21V Bivolt 110/220V Kit Maleta com 2 Baterias 28 Peças",
+      "priceMin": "107.7",
+      "priceMax": "162.49",
+      "discountRate": 68,
+      "commissionRate": 0.11,
+      "sales": 1349,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m8-mlczxisdlt6sf6",
+      "offerLink": "https://s.shopee.com.br/3VmX1JatLN"
     },
     {
       "niche": "Ferramentas",
@@ -6223,10 +6223,10 @@
       "priceMax": "139.99",
       "discountRate": 63,
       "commissionRate": 0.13,
-      "sales": 1427,
+      "sales": 2066,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-msq8pkzcrgg7b0",
-      "offerLink": "https://s.shopee.com.br/3VmHM3ZgzE"
+      "offerLink": "https://s.shopee.com.br/7fc5yxUEUN"
     },
     {
       "niche": "Ferramentas",
@@ -6282,29 +6282,29 @@
     },
     {
       "niche": "Ferramentas",
-      "itemId": 23297494295,
-      "productName": "Mini Motosserra Elétrica Sem Fio Portátil Bivolt 110v/220v 4 Polegadas 2 Baterias e Maleta Hagra",
-      "priceMin": "112.79",
-      "priceMax": "112.79",
-      "discountRate": 62,
-      "commissionRate": 0.08,
-      "sales": 538,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mut6m2azp8u8a9",
-      "offerLink": "https://s.shopee.com.br/4LLcQX9SQs"
-    },
-    {
-      "niche": "Ferramentas",
       "itemId": 18698826077,
       "productName": "Parafusadeira Furadeira Sem Fio 12V Com Maleta Brocas e Acessórios BPF 12K3 Wap",
       "priceMin": "134.1",
       "priceMax": "134.1",
       "discountRate": 60,
       "commissionRate": 0.12,
-      "sales": 2322,
+      "sales": 2538,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7qvdh-lkbb0guky0lu75",
-      "offerLink": "https://s.shopee.com.br/3B9bVSSe4U"
+      "offerLink": "https://s.shopee.com.br/8KrmmBRh8R"
+    },
+    {
+      "niche": "Ferramentas",
+      "itemId": 23297494295,
+      "productName": "Mini Motosserra Elétrica Sem Fio Portátil Bivolt 110v/220v 4 Polegadas 2 Baterias e Maleta Hagra",
+      "priceMin": "116.84",
+      "priceMax": "116.84",
+      "discountRate": 61,
+      "commissionRate": 0.08,
+      "sales": 552,
+      "ratingStar": "4.8",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mut6m2azp8u8a9",
+      "offerLink": "https://s.shopee.com.br/4LLcQX9SQs"
     },
     {
       "niche": "Ferramentas",
@@ -6327,7 +6327,7 @@
       "priceMax": "59.9",
       "discountRate": 70,
       "commissionRate": 0.13,
-      "sales": 166,
+      "sales": 167,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8417q74q7e9b1",
       "offerLink": "https://s.shopee.com.br/115ASP09H9"
@@ -6347,29 +6347,29 @@
     },
     {
       "niche": "Ferramentas",
-      "itemId": 43651647428,
-      "productName": "bomba Gasolina de combustível Para GX610 GX620 GX670 GXV610 GXV620 GXV670 GC135 GC160 GC190 GCV520 16700-Z0J-003",
-      "priceMin": "31.9",
-      "priceMax": "31.9",
-      "discountRate": 68,
-      "commissionRate": 0.11,
-      "sales": 219,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md79r6w1ozh80f",
-      "offerLink": "https://s.shopee.com.br/70MNbQzJ1d"
-    },
-    {
-      "niche": "Ferramentas",
       "itemId": 58267568296,
       "productName": "Cortador De Grama Elétrico Sem Fio Portátil Com Duas Baterias 48V E Lâmina De Serra Circular",
       "priceMin": "129.99",
       "priceMax": "139.99",
       "discountRate": 68,
       "commissionRate": 0.08,
-      "sales": 244,
+      "sales": 250,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mspvqixx94hz51",
       "offerLink": "https://s.shopee.com.br/6AnGbu2TiQ"
+    },
+    {
+      "niche": "Ferramentas",
+      "itemId": 43651647428,
+      "productName": "bomba Gasolina de combustível Para GX610 GX620 GX670 GXV610 GXV620 GXV670 GC135 GC160 GC190 GCV520 16700-Z0J-003",
+      "priceMin": "31.9",
+      "priceMax": "31.9",
+      "discountRate": 68,
+      "commissionRate": 0.11,
+      "sales": 205,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md79r6w1ozh80f",
+      "offerLink": "https://s.shopee.com.br/70MNbQzJ1d"
     },
     {
       "niche": "Ferramentas",
@@ -6412,6 +6412,19 @@
     },
     {
       "niche": "Ferramentas",
+      "itemId": 42508830767,
+      "productName": "110v Parafusadeira Furadeira elétrica Impacto Profissional 750w Mandril Acessórios Martelete Rompedor",
+      "priceMin": "161.98",
+      "priceMax": "161.98",
+      "discountRate": 57,
+      "commissionRate": 0.1,
+      "sales": 552,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwax88havcp616",
+      "offerLink": "https://s.shopee.com.br/5LEBCfd7E5"
+    },
+    {
+      "niche": "Ferramentas",
       "itemId": 53713165101,
       "productName": "Parafusadeira Furadeira 48V Bateria Lítio Recarregável Kit Chave De Fenda Dupla Duas Cores",
       "priceMin": "99.9",
@@ -6448,19 +6461,6 @@
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4eqen5xctvl68",
       "offerLink": "https://s.shopee.com.br/2gBFCKzGSq"
-    },
-    {
-      "niche": "Ferramentas",
-      "itemId": 42508830767,
-      "productName": "Parafusadeira Furadeira elétrica Impacto Profissional 750w Mandril Acessórios Martelete Rompedor",
-      "priceMin": "162.98",
-      "priceMax": "162.98",
-      "discountRate": 56,
-      "commissionRate": 0.1,
-      "sales": 787,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mokwnfybeya55b",
-      "offerLink": "https://s.shopee.com.br/4fyEkCVFcb"
     },
     {
       "niche": "Ferramentas",
@@ -6548,10 +6548,10 @@
       "priceMax": "38.98",
       "discountRate": 54,
       "commissionRate": 0.1,
-      "sales": 1137,
+      "sales": 1180,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfhx-m9bbbrv1pe5jab",
-      "offerLink": "https://s.shopee.com.br/2gDCG4XUkj"
+      "offerLink": "https://s.shopee.com.br/7pvWBHKOYM"
     },
     {
       "niche": "Ferramentas",
@@ -6587,10 +6587,10 @@
       "priceMax": "27.79",
       "discountRate": 54,
       "commissionRate": 0.08,
-      "sales": 1805,
+      "sales": 1792,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261n-mj850rne85j7df",
-      "offerLink": "https://s.shopee.com.br/3LT5EhDGSa"
+      "offerLink": "https://s.shopee.com.br/8VBCyUR3nS"
     },
     {
       "niche": "Ferramentas",
@@ -6665,10 +6665,10 @@
       "priceMax": "38.99",
       "discountRate": 52,
       "commissionRate": 0.1,
-      "sales": 2380,
+      "sales": 2328,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-md1js8nzgjr517",
-      "offerLink": "https://s.shopee.com.br/7fc4OeFBOQ"
+      "offerLink": "https://s.shopee.com.br/AKcr9rK54d"
     },
     {
       "niche": "Ferramentas",
@@ -6678,10 +6678,10 @@
       "priceMax": "239",
       "discountRate": 50,
       "commissionRate": 0.16,
-      "sales": 1334,
+      "sales": 1378,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mw5fsb52ups381",
-      "offerLink": "https://s.shopee.com.br/6L6dHHGaeG"
+      "offerLink": "https://s.shopee.com.br/6VQ8aoYfrG"
     },
     {
       "niche": "Ferramentas",
@@ -6726,14 +6726,14 @@
       "niche": "Ferramentas",
       "itemId": 58253107315,
       "productName": "Kit 6/12 Brocas 3 em 1 Lorben Faz Rosca Chanfra Perfura HSS M3/M4/M5/M6/M8/M10",
-      "priceMin": "25.99",
-      "priceMax": "49.98",
+      "priceMin": "25.98",
+      "priceMax": "49.95",
       "discountRate": 52,
       "commissionRate": 0.08,
-      "sales": 1748,
+      "sales": 1924,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjkwo7rwcv0hf7",
-      "offerLink": "https://s.shopee.com.br/7fbsDGESbc"
+      "offerLink": "https://s.shopee.com.br/2qWqE5dQhJ"
     },
     {
       "niche": "Ferramentas",
@@ -6743,7 +6743,7 @@
       "priceMax": "39.9",
       "discountRate": 52,
       "commissionRate": 0.08,
-      "sales": 2738,
+      "sales": 2685,
       "ratingStar": "4.8",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-me00pzi5xkow75",
       "offerLink": "https://s.shopee.com.br/2gDORSYDXU"
@@ -6799,19 +6799,6 @@
       "ratingStar": "4.6",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lz-mt7hg95j0ef908",
       "offerLink": "https://s.shopee.com.br/3VlfhPXxob"
-    },
-    {
-      "niche": "Ferramentas",
-      "itemId": 58263538441,
-      "productName": "Furadeira Parafusadeira De Impacto Sem Fio 21V 3 Funções Kit Completo Com Acessórios Profissionais",
-      "priceMin": "181",
-      "priceMax": "191",
-      "discountRate": 50,
-      "commissionRate": 0.1,
-      "sales": 599,
-      "ratingStar": "4.9",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-mw9o644qmyv46a",
-      "offerLink": "https://s.shopee.com.br/4qHpUWMIgq"
     },
     {
       "niche": "Ferramentas",
@@ -6873,7 +6860,7 @@
       "priceMax": "19.9",
       "discountRate": 50,
       "commissionRate": 0.08,
-      "sales": 7299,
+      "sales": 7277,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reqp-m8urru64pcpdff",
       "offerLink": "https://s.shopee.com.br/5LE9cMO47k"
@@ -6890,19 +6877,6 @@
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbm2zb4w2o3c48",
       "offerLink": "https://s.shopee.com.br/8fSNbce1XY"
-    },
-    {
-      "niche": "Ferramentas",
-      "itemId": 23098834466,
-      "productName": "Kit Serra Adaptador de Serra Tico-Tico Elétrica para Furadeira e Parafusadeira, Ferramenta de Corte p/ Madeira",
-      "priceMin": "27.79",
-      "priceMax": "27.79",
-      "discountRate": 54,
-      "commissionRate": 0.08,
-      "sales": 369,
-      "ratingStar": "4.7",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdvn-mdqyys6nkcfw98",
-      "offerLink": "https://s.shopee.com.br/5AujQ46Hk7"
     },
     {
       "niche": "Ferramentas",
@@ -6932,6 +6906,19 @@
     },
     {
       "niche": "Ferramentas",
+      "itemId": 23098834466,
+      "productName": "Kit Serra Adaptador de Serra Tico-Tico Elétrica para Furadeira e Parafusadeira, Ferramenta de Corte p/ Madeira",
+      "priceMin": "27.79",
+      "priceMax": "27.79",
+      "discountRate": 54,
+      "commissionRate": 0.08,
+      "sales": 363,
+      "ratingStar": "4.7",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdvn-mdqyys6nkcfw98",
+      "offerLink": "https://s.shopee.com.br/5AujQ46Hk7"
+    },
+    {
+      "niche": "Ferramentas",
       "itemId": 22595016599,
       "productName": "Reparo Rápido Pneu Furado Sem Câmara Parafuso Borracha Vedação Instantânea Carro Moto Bike c/ Estojo (20 ou 40 Peças)",
       "priceMin": "23.9",
@@ -6958,6 +6945,19 @@
     },
     {
       "niche": "Ferramentas",
+      "itemId": 58263538441,
+      "productName": "Furadeira Parafusadeira De Impacto Sem Fio 21V 3 Funções Kit Completo Com Acessórios Profissionais",
+      "priceMin": "180.99",
+      "priceMax": "190.99",
+      "discountRate": 50,
+      "commissionRate": 0.1,
+      "sales": 450,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-mw9o644qmyv46a",
+      "offerLink": "https://s.shopee.com.br/7KzFaLVVAH"
+    },
+    {
+      "niche": "Ferramentas",
       "itemId": 58258886641,
       "productName": "Caixa Organizadora 20 Divisórias Para Parafusos Pregos Buchas Chaves Ferramentas e Peças Pequenas",
       "priceMin": "32.5",
@@ -6968,6 +6968,19 @@
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mpc7cuxrjoxtc5",
       "offerLink": "https://s.shopee.com.br/1qccged4AP"
+    },
+    {
+      "niche": "Ferramentas",
+      "itemId": 52768536168,
+      "productName": "Parafusadeira e Furadeira a Bateria 12V 25Nm WF 12K3.2 com Maleta e Acessórios WAP",
+      "priceMin": "129.9",
+      "priceMax": "129.9",
+      "discountRate": 47,
+      "commissionRate": 0.1,
+      "sales": 5644,
+      "ratingStar": "4.9",
+      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82582-mto6hokrg4xv56",
+      "offerLink": "https://s.shopee.com.br/9V3kAKNFlU"
     },
     {
       "niche": "Ferramentas",
@@ -6999,27 +7012,14 @@
       "niche": "Ferramentas",
       "itemId": 58203254207,
       "productName": "Kit Parafusadeira/furadeira 48 pçs Portátil carregador Usb Leve Forte Desmontar e montar",
-      "priceMin": "38.99",
-      "priceMax": "38.99",
-      "discountRate": 42,
+      "priceMin": "39.99",
+      "priceMax": "39.99",
+      "discountRate": 40,
       "commissionRate": 0.1,
-      "sales": 883,
+      "sales": 898,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjgn4186mjup7b",
-      "offerLink": "https://s.shopee.com.br/40iiUzPTNl"
-    },
-    {
-      "niche": "Ferramentas",
-      "itemId": 22595171146,
-      "productName": "Kit Parafusadeira Furadeira Sem Fio 48 Peças À Bateria Carregador Usb Portátil Leve com Maleta",
-      "priceMin": "38.99",
-      "priceMax": "46.79",
-      "discountRate": 38,
-      "commissionRate": 0.1,
-      "sales": 1402,
-      "ratingStar": "4.8",
-      "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82596-ms3y9fkx7ev962",
-      "offerLink": "https://s.shopee.com.br/30qBJ9THPT"
+      "offerLink": "https://s.shopee.com.br/7fc5yyL1tL"
     },
     {
       "niche": "Iluminação",
@@ -7042,10 +7042,10 @@
       "priceMax": "23.68",
       "discountRate": 81,
       "commissionRate": 0.23,
-      "sales": 1422,
+      "sales": 1244,
       "ratingStar": "4.9",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823ph-mp4lwoum213h99",
-      "offerLink": "https://s.shopee.com.br/BVyQAPy4Z"
+      "offerLink": "https://s.shopee.com.br/8po3N7yaLS"
     },
     {
       "niche": "Iluminação",
@@ -7198,10 +7198,10 @@
       "priceMax": "27.98",
       "discountRate": 71,
       "commissionRate": 0.11,
-      "sales": 3292,
+      "sales": 2958,
       "ratingStar": "4.7",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbks-lnuai947xors77",
-      "offerLink": "https://s.shopee.com.br/8VB6LTuF9t"
+      "offerLink": "https://s.shopee.com.br/6VQ8aq7T4i"
     },
     {
       "niche": "Iluminação",
