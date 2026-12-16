@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Fila WhatsApp — 2026-12-16</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{ --paper:#FBF6F4; --ink:#2B1E22; --ink-soft:#6B585D; --line:#E9DBDD; --accent:#B23A63; --accent-strong:#8C2A4C; --ok:#3F7D5C; --ok-soft:#DCEEE3; }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,sans-serif; padding:24px; }
+  h1{ font-size:20px; margin:0 0 4px; }
+  p.sub{ color:var(--ink-soft); font-size:13.5px; margin:0 0 16px; }
+  .progress{ display:flex; align-items:center; gap:12px; margin:0 0 24px; max-width:1100px; }
+  .progress-bar{ flex:1; height:8px; background:var(--line); border-radius:99px; overflow:hidden; }
+  .progress-fill{ height:100%; width:0%; background:var(--ok); border-radius:99px; transition:width .3s ease; }
+  .progress-label{ font-size:13px; font-weight:700; color:var(--ink-soft); white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; max-width:1100px; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .card.done{ opacity:.5; }
+  .media{ display:block; position:relative; aspect-ratio:1/1; background:#f2eae8; cursor:pointer; }
+  .media img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .posted-badge{ display:none; position:absolute; top:10px; left:10px; background:var(--ok); color:#fff; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:99px; }
+  .card.done .posted-badge{ display:inline-block; }
+  .body{ padding:14px 16px 16px; display:flex; flex-direction:column; gap:10px; }
+  .tag{ font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--accent-strong); }
+  .caption{ font-family:inherit; font-size:12.5px; white-space:pre-wrap; background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:10px; margin:0; max-height:220px; overflow-y:auto; }
+  .actions{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .copy-btn, .copy-img-btn{ font-family:inherit; font-size:13px; font-weight:700; padding:9px 14px; border-radius:8px; border:none; cursor:pointer; }
+  .copy-btn{ background:var(--accent); color:#fff; }
+  .copy-img-btn{ background:var(--accent-soft); color:var(--accent-strong); }
+  .copy-btn.copied, .copy-img-btn.copied{ background:var(--ok); color:#fff; }
+  .img-link{ font-size:12.5px; color:var(--accent-strong); }
+  .undo-btn{ display:none; font-family:inherit; font-size:12px; padding:6px 10px; border-radius:8px; border:1px solid var(--line); background:none; color:var(--ink-soft); cursor:pointer; }
+  .card.done .undo-btn{ display:inline-block; }
+</style></head>
+<body>
+  <h1>Fila de postagem — WhatsApp</h1>
+  <p class="sub">20 produtos. 1) Clica em "🖼️ Copiar imagem" — 2) cola direto no WhatsApp (Ctrl+V) — 3) clica em "Copiar legenda" e cola embaixo. Sem precisar baixar nem salvar nada na mão. A foto de cada card também é clicável e abre o produto na Shopee, pra conferir antes de postar. O card marca "✓ Postado" sozinho depois que você copiar — e continua marcado mesmo se a fila for atualizada de novo amanhã, então nunca fica em dúvida do que já foi postado.</p>
+  <div class="progress">
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <span class="progress-label" id="progressLabel">0 de 20 já postados</span>
+  </div>
+  <div class="grid">
+    <article class="card" data-index="1" data-item-id="40433972744" data-image-url="https://cf.shopee.com.br/file/br-11134207-820lp-mse4xbns58uf1d">
+      <a class="media" href="https://s.shopee.com.br/1BKislHVV" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820lp-mse4xbns58uf1d" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 1/20</span>
+        <pre class="caption">Pra deixar seu cantinho mais aconchegante:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-67% OFF*
+
+*Cascata 400 Led 10m Externa Blindada Natal 8 Funções de Pisca A Prova D&#x27;agua Cor Das Luzes Branco Quente 110v e 220V*
+
+*R$ 66,00* _(de R$ 200,00)_
+
+⭐ 4.9  ·  🛍️ 665 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/1BKislHVV
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820lp-mse4xbns58uf1d" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="2" data-item-id="58201651560" data-image-url="https://cf.shopee.com.br/file/br-11134207-81ztc-mk10jyp10p3523">
+      <a class="media" href="https://s.shopee.com.br/7VGZsw1sq7" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mk10jyp10p3523" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 2/20</span>
+        <pre class="caption">Pra deixar seu cantinho mais aconchegante:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-67% OFF*
+
+*Fita de Led Neon Painel Interior Carro Decoração Automotiva Tunning 12V 3 / 5 metros Top Luxo ZEM*
+
+*R$ 11,39* _(de R$ 34,52)_
+
+⭐ 4.8  ·  🛍️ 407 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/7VGZsw1sq7
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81ztc-mk10jyp10p3523" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="3" data-item-id="19897499204" data-image-url="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65">
+      <a class="media" href="https://s.shopee.com.br/LpaHp0fSE" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 3/20</span>
+        <pre class="caption">Não custa nada testar, o preço tá um convite:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-55% OFF*
+
+*Protetor Solar Facial com Cor Toque Seco FPS 50 Alta Proteção Efeito Natural Sunless Envio Imediato*
+
+*R$ 26,99* _(de R$ 59,98)_
+
+⭐ 4.9  ·  🛍️ 1856 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/LpaHp0fSE
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="4" data-item-id="19897499204" data-image-url="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65">
+      <a class="media" href="https://s.shopee.com.br/3LTBrMSVdl" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Maquiagem &middot; 4/20</span>
+        <pre class="caption">Aquele produtinho que não pode faltar na nécessaire:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-55% OFF*
+
+*Protetor Solar Facial com Cor Toque Seco FPS 50 Alta Proteção Efeito Natural Sunless Envio Imediato*
+
+*R$ 26,99* _(de R$ 59,98)_
+
+⭐ 4.9  ·  🛍️ 1856 vendidos  ·  💄 Maquiagem
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/3LTBrMSVdl
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="5" data-item-id="22694365232" data-image-url="https://cf.shopee.com.br/file/sg-11134201-824ht-me0an5wfqozna9">
+      <a class="media" href="https://s.shopee.com.br/6L5r4ZorAs" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-824ht-me0an5wfqozna9" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 5/20</span>
+        <pre class="caption">Pra quem vive em pé o dia todo, esse aqui ajuda:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-54% OFF*
+
+*Kit Pares Meia Bichinhos Divertida Sapatilha Feminina Algodão Adulto Infantil*
+
+Tava R$ 30,22, agora só *R$ 13,90*
+
+⭐ 4.8  ·  🛍️ 1094 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/6L5r4ZorAs
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-824ht-me0an5wfqozna9" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="6" data-item-id="56102586912" data-image-url="https://cf.shopee.com.br/file/sg-11134301-8260u-mj9nkfgbry0z65">
+      <a class="media" href="https://s.shopee.com.br/9peHmCUs4K" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134301-8260u-mj9nkfgbry0z65" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 6/20</span>
+        <pre class="caption">Não custa nada testar, o preço tá um convite:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-53% OFF*
+
+*LAIKOU Facial de Vitamina C VC Clareador Anti-Envelhecimento Manchas Escuras Hidratante 17ml*
+
+*R$ 11,67* _(de R$ 24,83)_
+
+⭐ 5  ·  🛍️ 1666 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/9peHmCUs4K
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134301-8260u-mj9nkfgbry0z65" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="7" data-item-id="22894786269" data-image-url="https://cf.shopee.com.br/file/br-11134207-81ztc-mjjby2c8otmuc4">
+      <a class="media" href="https://s.shopee.com.br/1gIQBXYNVf" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mjjby2c8otmuc4" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 7/20</span>
+        <pre class="caption">Pra deixar seu cantinho mais aconchegante:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-53% OFF*
+
+*Kit com 4 Luminárias Solares 180 LED｜Sensor e Controle Remoto para Poste e Parede*
+
+Tava R$ 60,43, agora só *R$ 28,40*
+
+⭐ 4.8  ·  🛍️ 2107 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/1gIQBXYNVf
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81ztc-mjjby2c8otmuc4" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="8" data-item-id="19699890993" data-image-url="https://cf.shopee.com.br/file/sg-11134201-824ja-mfd6woytu7t755">
+      <a class="media" href="https://s.shopee.com.br/5fosKjYJ91" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-824ja-mfd6woytu7t755" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 8/20</span>
+        <pre class="caption">Rotina de skincare boa não precisa custar caro, olha só:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-52% OFF*
+
+*Kit Sabonete + Hidratante + Esfoliante Rhenuks 200ml Corpo e Rosto 10 fragrâncias*
+
+De ~R$ 60,08~ por *R$ 28,84*
+
+⭐ 4.7  ·  🛍️ 394 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/5fosKjYJ91
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-824ja-mfd6woytu7t755" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="9" data-item-id="40902204061" data-image-url="https://cf.shopee.com.br/file/sg-11134201-7ravn-ma8bdb4ajyw775">
+      <a class="media" href="https://s.shopee.com.br/8pnC37toqh" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-7ravn-ma8bdb4ajyw775" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Maquiagem &middot; 9/20</span>
+        <pre class="caption">Aquele produtinho que não pode faltar na nécessaire:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-52% OFF*
+
+*Girar Delineador Carimbo Integrado Preto Marrom Dupla Ponta Asa Estêncil À Prova Dwaterproof Água De Manchas Caneta*
+
+De ~R$ 27,06~ por *R$ 12,99*
+
+⭐ 4.8  ·  🛍️ 1076 vendidos  ·  💄 Maquiagem
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/8pnC37toqh
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-7ravn-ma8bdb4ajyw775" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="10" data-item-id="45956662918" data-image-url="https://cf.shopee.com.br/file/cn-11134207-820l4-mlbvvmrkjpjc48">
+      <a class="media" href="https://s.shopee.com.br/2LXj6w8XB8" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-mlbvvmrkjpjc48" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Moda Feminina &middot; 10/20</span>
+        <pre class="caption">Separei essa pensando em quem gosta de estar sempre na moda:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-52% OFF*
+
+*MARESOL Novo Estilo Cinto Fino Moda Feminina Jeans Must-Have All-Match Saia*
+
+*R$ 40,73* _(de R$ 84,85)_
+
+⭐ 4.9  ·  🛍️ 1929 vendidos  ·  👗 Moda Feminina
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/2LXj6w8XB8
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/cn-11134207-820l4-mlbvvmrkjpjc48" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="11" data-item-id="58253347883" data-image-url="https://cf.shopee.com.br/file/br-11134207-81ztc-mjis59nbonib20">
+      <a class="media" href="https://s.shopee.com.br/2VssYjexUi" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mjis59nbonib20" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 11/20</span>
+        <pre class="caption">Conforto e estilo juntos, sem pesar no bolso:
+
+👟 ACHADINHO DO DIA 👟
+📉 *-47% OFF*
+
+*Bota Feminina Cano Curto Preta Salto Grosso Tratorada Confortável Moda Inverno*
+
+De ~R$ 90,38~ por *R$ 47,90*
+
+⭐ 4.8  ·  🛍️ 878 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/2VssYjexUi
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81ztc-mjis59nbonib20" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="12" data-item-id="58205320938" data-image-url="https://cf.shopee.com.br/file/br-11134207-81zup-mksih9pltgxsed">
+      <a class="media" href="https://s.shopee.com.br/6L522ta9HD" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81zup-mksih9pltgxsed" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Moda Feminina &middot; 12/20</span>
+        <pre class="caption">Pra renovar o guarda-roupa sem culpa no cartão:
+
+👗 SEPARADINHO PRA VOCÊ 👗
+📉 *-44% OFF*
+
+*Kit 3 T-Shirt Algodão 30.1 Comfort Confortavel Estilosa Baby Look Casual Básica Urbana*
+
+Tava R$ 89,27, agora só *R$ 49,99*
+
+⭐ 4.8  ·  🛍️ 3630 vendidos  ·  👗 Moda Feminina
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/6L522ta9HD
+
+_Se ficar na dúvida, o preço pode voltar ao normal amanhã._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81zup-mksih9pltgxsed" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="13" data-item-id="23494759005" data-image-url="https://cf.shopee.com.br/file/br-11134207-820le-mqq0z7tlwcg1ab">
+      <a class="media" href="https://s.shopee.com.br/AAJVzwEsUt" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820le-mqq0z7tlwcg1ab" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Moda Feminina &middot; 13/20</span>
+        <pre class="caption">Look novo com preço de amiga:
+
+👗 ACHADINHO DO DIA 👗
+📉 *-40% OFF*
+
+*Camiseta Feminina Poderosas - Camisetão Levinho de Treino Algoão Premium*
+
+De ~R$ 33,17~ por *R$ 19,90*
+
+⭐ 4.9  ·  🛍️ 4158 vendidos  ·  👗 Moda Feminina
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/AAJVzwEsUt
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820le-mqq0z7tlwcg1ab" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="14" data-item-id="58269629179" data-image-url="https://cf.shopee.com.br/file/br-11134207-820m1-mtty6ka8az2a45">
+      <a class="media" href="https://s.shopee.com.br/4LLj3AlRL8" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820m1-mtty6ka8az2a45" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 14/20</span>
+        <pre class="caption">Sua pele merece esse tipo de carinho 💕
+
+🧴 VALE A PENA CONFERIR 🧴
+📉 *-39% OFF*
+
+*Protetor Solar Facial Hidrabene FPS 60 Efeito Invisível Ácido Hialurônico Alistin Toque Seco 50g*
+
+*R$ 29,90* _(de R$ 49,02)_
+
+⭐ 4.9  ·  🛍️ 1738 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/4LLj3AlRL8
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820m1-mtty6ka8az2a45" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="15" data-item-id="58212710640" data-image-url="https://cf.shopee.com.br/file/br-11134207-820la-mt5jyzj5gvesf1">
+      <a class="media" href="https://s.shopee.com.br/6fjdpUT5V5" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820la-mt5jyzj5gvesf1" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Maquiagem &middot; 15/20</span>
+        <pre class="caption">Aquele produtinho que não pode faltar na nécessaire:
+
+💄 VALE A PENA CONFERIR 💄
+📉 *-34% OFF*
+
+*Máscara de Cílios Lavável, Longa Duração, 9x Mais Volume, Cor Preto, The Colossal Volum&#x27; Express Maybelline NY, 8ml*
+
+*R$ 44,90* _(de R$ 68,03)_
+
+⭐ 4.9  ·  🛍️ 2252 vendidos  ·  💄 Maquiagem
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/6fjdpUT5V5
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820la-mt5jyzj5gvesf1" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="16" data-item-id="20699596774" data-image-url="https://cf.shopee.com.br/file/br-11134207-7r98o-m5enx9tywnua28">
+      <a class="media" href="https://s.shopee.com.br/2qWvGX5zVR" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m5enx9tywnua28" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Ferramentas &middot; 16/20</span>
+        <pre class="caption">Aquele item que você vai usar toda semana:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-79% OFF*
+
+*Adaptador Mandril Engate Rápido Soquetes Brocas Bits Parafusadeira e Furadeira Encaixe Sextavado*
+
+*R$ 19,90* _(de R$ 94,76)_
+
+⭐ 4.8  ·  🛍️ 1036 vendidos  ·  🛠️ Ferramentas
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/2qWvGX5zVR
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-7r98o-m5enx9tywnua28" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="17" data-item-id="23699167573" data-image-url="https://cf.shopee.com.br/file/br-11134207-81z1k-mip9qmrivmyuc0">
+      <a class="media" href="https://s.shopee.com.br/3B9QxRaxf8" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mip9qmrivmyuc0" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Ferramentas &middot; 17/20</span>
+        <pre class="caption">Aquele item que você vai usar toda semana:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-78% OFF*
+
+*Jogo 10 Bits Ponteira Phillips Imantada Furadeira Parafusadeira Antiderrapante*
+
+Tava R$ 90,86, agora só *R$ 19,99*
+
+⭐ 4.8  ·  🛍️ 1689 vendidos  ·  🛠️ Ferramentas
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/3B9QxRaxf8
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81z1k-mip9qmrivmyuc0" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="18" data-item-id="41881390443" data-image-url="https://cf.shopee.com.br/file/br-11134201-820l5-mpscfmvj9y4hcf">
+      <a class="media" href="https://s.shopee.com.br/1gKxsMXAZH" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134201-820l5-mpscfmvj9y4hcf" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 18/20</span>
+        <pre class="caption">Aquele calçado que dá pra usar com tudo:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-70% OFF*
+
+*Sapatilha Infantil Menina Batizado Branca Daminha Festa Casamento Confortável Antiderrapante Leve Feminina 20 ao 34*
+
+De ~R$ 99,67~ por *R$ 29,90*
+
+⭐ 4.9  ·  🛍️ 2558 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/1gKxsMXAZH
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134201-820l5-mpscfmvj9y4hcf" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="19" data-item-id="23595164478" data-image-url="https://cf.shopee.com.br/file/sg-11134201-8259x-mrjzjjh924g09a">
+      <a class="media" href="https://s.shopee.com.br/3g62Fyw6hA" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-8259x-mrjzjjh924g09a" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Maquiagem &middot; 19/20</span>
+        <pre class="caption">Bora dar um upgrade na make de hoje?
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-69% OFF*
+
+*Paleta de Maquiagem 3 em 1 Sombras Blush e Pó Compacto Kit Completo com Pincéis e Esponja Portátil Viagem*
+
+De ~R$ 160,00~ por *R$ 49,60*
+
+⭐ 4.9  ·  🛍️ 726 vendidos  ·  💄 Maquiagem
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/3g62Fyw6hA
+
+_Se ficar na dúvida, o preço pode voltar ao normal amanhã._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-8259x-mrjzjjh924g09a" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="20" data-item-id="19597455368" data-image-url="https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007">
+      <a class="media" href="https://s.shopee.com.br/9KkLTenwOB" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 20/20</span>
+        <pre class="caption">Uma luz certa muda todo o clima do ambiente:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-68% OFF*
+
+*Kit 3 Luminaria de emergencia 30 leds 2W Branco Frio*
+
+Tava R$ 130,94, agora só *R$ 41,90*
+
+⭐ 4.8  ·  🛍️ 3052 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/9KkLTenwOB
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820mf-mu3sumfeuio007" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article></div>
+<script>
+var STORAGE_KEY = 'achadinhos_wpp_postados';
+
+function loadPosted(){
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; }
+  catch(e) { return {}; }
+}
+function savePosted(map){
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(map)); } catch(e) {}
+}
+function updateProgress(){
+  var total = document.querySelectorAll('.card').length;
+  var done = document.querySelectorAll('.card.done').length;
+  document.getElementById('progressLabel').textContent = done + ' de ' + total + ' já postados';
+  document.getElementById('progressFill').style.width = (total ? (done/total*100) : 0) + '%';
+}
+
+var posted = loadPosted();
+document.querySelectorAll('.card').forEach(function(card){
+  var id = card.getAttribute('data-item-id');
+  if (posted[id]) {
+    card.classList.add('done');
+    card.querySelector('.copy-btn').textContent = 'Copiar de novo';
+  }
+});
+updateProgress();
+
+async function fetchAsPngBlob(url){
+  var resp = await fetch(url, { mode: 'cors' });
+  var blob = await resp.blob();
+  var bitmap = await createImageBitmap(blob);
+  var canvas = document.createElement('canvas');
+  canvas.width = bitmap.width;
+  canvas.height = bitmap.height;
+  canvas.getContext('2d').drawImage(bitmap, 0, 0);
+  return new Promise(function(resolve){ canvas.toBlob(resolve, 'image/png'); });
+}
+
+document.querySelectorAll('.copy-img-btn').forEach(function(btn){
+  btn.addEventListener('click', async function(){
+    var card = btn.closest('.card');
+    var url = card.getAttribute('data-image-url');
+    var original = btn.textContent;
+    try{
+      var pngBlob = await fetchAsPngBlob(url);
+      await navigator.clipboard.write([new ClipboardItem({ 'image/png': pngBlob })]);
+      btn.textContent = 'Imagem copiada!';
+      btn.classList.add('copied');
+      setTimeout(function(){ btn.textContent = original; btn.classList.remove('copied'); }, 2000);
+    } catch(e){
+      btn.textContent = 'Não deu, abrindo...';
+      window.open(url, '_blank');
+      setTimeout(function(){ btn.textContent = original; }, 2500);
+    }
+  });
+});
+
+document.querySelectorAll('.copy-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var card = btn.closest('.card');
+    var id = card.getAttribute('data-item-id');
+    var text = card.querySelector('.caption').textContent;
+    navigator.clipboard.writeText(text).then(function(){
+      var original = card.classList.contains('done') ? 'Copiar de novo' : 'Copiar legenda';
+      btn.textContent = 'Copiado!';
+      btn.classList.add('copied');
+      card.classList.add('done');
+      posted[id] = Date.now();
+      savePosted(posted);
+      updateProgress();
+      setTimeout(function(){ btn.textContent = 'Copiar de novo'; btn.classList.remove('copied'); }, 2000);
+    });
+  });
+});
+
+document.querySelectorAll('.undo-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var card = btn.closest('.card');
+    var id = card.getAttribute('data-item-id');
+    delete posted[id];
+    savePosted(posted);
+    card.classList.remove('done');
+    card.querySelector('.copy-btn').textContent = 'Copiar legenda';
+    updateProgress();
+  });
+});
+</script>
+</body></html>
