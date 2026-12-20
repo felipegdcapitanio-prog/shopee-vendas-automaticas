@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Fila WhatsApp — 2026-12-20</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{ --paper:#FBF6F4; --ink:#2B1E22; --ink-soft:#6B585D; --line:#E9DBDD; --accent:#B23A63; --accent-strong:#8C2A4C; --ok:#3F7D5C; --ok-soft:#DCEEE3; }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,sans-serif; padding:24px; }
+  h1{ font-size:20px; margin:0 0 4px; }
+  p.sub{ color:var(--ink-soft); font-size:13.5px; margin:0 0 16px; }
+  .progress{ display:flex; align-items:center; gap:12px; margin:0 0 24px; max-width:1100px; }
+  .progress-bar{ flex:1; height:8px; background:var(--line); border-radius:99px; overflow:hidden; }
+  .progress-fill{ height:100%; width:0%; background:var(--ok); border-radius:99px; transition:width .3s ease; }
+  .progress-label{ font-size:13px; font-weight:700; color:var(--ink-soft); white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; max-width:1100px; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .card.done{ opacity:.5; }
+  .media{ display:block; position:relative; aspect-ratio:1/1; background:#f2eae8; cursor:pointer; }
+  .media img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .posted-badge{ display:none; position:absolute; top:10px; left:10px; background:var(--ok); color:#fff; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:99px; }
+  .card.done .posted-badge{ display:inline-block; }
+  .body{ padding:14px 16px 16px; display:flex; flex-direction:column; gap:10px; }
+  .tag{ font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--accent-strong); }
+  .caption{ font-family:inherit; font-size:12.5px; white-space:pre-wrap; background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:10px; margin:0; max-height:220px; overflow-y:auto; }
+  .actions{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .copy-btn, .copy-img-btn{ font-family:inherit; font-size:13px; font-weight:700; padding:9px 14px; border-radius:8px; border:none; cursor:pointer; }
+  .copy-btn{ background:var(--accent); color:#fff; }
+  .copy-img-btn{ background:var(--accent-soft); color:var(--accent-strong); }
+  .copy-btn.copied, .copy-img-btn.copied{ background:var(--ok); color:#fff; }
+  .img-link{ font-size:12.5px; color:var(--accent-strong); }
+  .undo-btn{ display:none; font-family:inherit; font-size:12px; padding:6px 10px; border-radius:8px; border:1px solid var(--line); background:none; color:var(--ink-soft); cursor:pointer; }
+  .card.done .undo-btn{ display:inline-block; }
+</style></head>
+<body>
+  <h1>Fila de postagem — WhatsApp</h1>
+  <p class="sub">20 produtos. 1) Clica em "🖼️ Copiar imagem" — 2) cola direto no WhatsApp (Ctrl+V) — 3) clica em "Copiar legenda" e cola embaixo. Sem precisar baixar nem salvar nada na mão. A foto de cada card também é clicável e abre o produto na Shopee, pra conferir antes de postar. O card marca "✓ Postado" sozinho depois que você copiar — e continua marcado mesmo se a fila for atualizada de novo amanhã, então nunca fica em dúvida do que já foi postado.</p>
+  <div class="progress">
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <span class="progress-label" id="progressLabel">0 de 20 já postados</span>
+  </div>
+  <div class="grid">
+    <article class="card" data-index="1" data-item-id="20098271687" data-image-url="https://cf.shopee.com.br/file/br-11134207-820lt-mugginkhuayo03">
+      <a class="media" href="https://s.shopee.com.br/70MY3hTwvO" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820lt-mugginkhuayo03" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 1/20</span>
+        <pre class="caption">Sua pele merece esse tipo de carinho 💕
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-60% OFF*
+
+*Tiras de Banho de Silicone Esfoliante de Corpo Prática*
+
+*R$ 11,99* _(de R$ 29,97)_
+
+⭐ 4.8  ·  🛍️ 1637 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/70MY3hTwvO
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820lt-mugginkhuayo03" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="2" data-item-id="23999314273" data-image-url="https://cf.shopee.com.br/file/br-11134207-81ztc-mk3wepd0ly4g52">
+      <a class="media" href="https://s.shopee.com.br/113Vh6P2n0" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mk3wepd0ly4g52" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 2/20</span>
+        <pre class="caption">Sapato bom é sinônimo de dia mais leve:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-60% OFF*
+
+*Tênis SNEEKS Feminino para Uso Diário Prático e Estiloso Super Promoção*
+
+Tava R$ 99,97, agora só *R$ 39,99*
+
+⭐ 4.9  ·  🛍️ 2818 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/113Vh6P2n0
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81ztc-mk3wepd0ly4g52" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="3" data-item-id="23396886154" data-image-url="https://cf.shopee.com.br/file/br-11134207-7r98o-llnkmg0141r71f">
+      <a class="media" href="https://s.shopee.com.br/1LfbNmSETI" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-llnkmg0141r71f" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 3/20</span>
+        <pre class="caption">Pra deixar seu cantinho mais aconchegante:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-60% OFF*
+
+*Fita Led Rgb 3528 Colorida 5m + Controle 300 Led  Decoração Casa Loja Gesso Teto Sanca Vitrine*
+
+*R$ 19,99* _(de R$ 49,97)_
+
+⭐ 4.6  ·  🛍️ 2297 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/1LfbNmSETI
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-7r98o-llnkmg0141r71f" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="4" data-item-id="23794315908" data-image-url="https://cf.shopee.com.br/file/sg-11134201-7rdy4-mdkpfkapdxeyd2">
+      <a class="media" href="https://s.shopee.com.br/9052Vs3NQN" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdy4-mdkpfkapdxeyd2" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 4/20</span>
+        <pre class="caption">Uma luz certa muda todo o clima do ambiente:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-60% OFF*
+
+*Luminária de Mesa 3 Tons Abajur Cristal Candeeiro Cabeceira LED Recarregável Decoração Sala Quarto*
+
+Tava R$ 139,97, agora só *R$ 55,99*
+
+⭐ 4.9  ·  🛍️ 1081 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/9052Vs3NQN
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-7rdy4-mdkpfkapdxeyd2" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="5" data-item-id="19998273852" data-image-url="https://cf.shopee.com.br/file/sg-11134201-822x8-modrgprush6pd2">
+      <a class="media" href="https://s.shopee.com.br/905E0EykmY" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-822x8-modrgprush6pd2" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 5/20</span>
+        <pre class="caption">Detalhe pequeno, diferença grande no ambiente:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-60% OFF*
+
+*Luminária De Mesa Sem Fio Touch Led Recarregável Para Jantar E Quarto*
+
+*R$ 39,99* _(de R$ 99,97)_
+
+⭐ 4.9  ·  🛍️ 505 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/905E0EykmY
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-822x8-modrgprush6pd2" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="6" data-item-id="22591584429" data-image-url="https://cf.shopee.com.br/file/sg-11134207-823re-mp98qk0cxc7536">
+      <a class="media" href="https://s.shopee.com.br/9fKrZtVVPJ" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134207-823re-mp98qk0cxc7536" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 6/20</span>
+        <pre class="caption">Não custa nada testar, o preço tá um convite:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-59% OFF*
+
+*[OFFICIAL] SKIN1004 Madagascar Centella Probio-Cica Intensive Ampoule 30ml,50ml,95ml*
+
+Tava R$ 138,98, agora só *R$ 56,98*
+
+⭐ 5  ·  🛍️ 1459 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/9fKrZtVVPJ
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134207-823re-mp98qk0cxc7536" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="7" data-item-id="22294416370" data-image-url="https://cf.shopee.com.br/file/br-11134207-81z1k-mefxl407v282c1">
+      <a class="media" href="https://s.shopee.com.br/9zya8nMMOJ" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mefxl407v282c1" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 7/20</span>
+        <pre class="caption">Conforto e estilo juntos, sem pesar no bolso:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-59% OFF*
+
+*Sandália Feminina Asa Delta Rasteira Conforto Medalhas Douradas com Fivela Reveillon*
+
+Tava R$ 109,51, agora só *R$ 44,90*
+
+⭐ 4.9  ·  🛍️ 1962 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/9zya8nMMOJ
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81z1k-mefxl407v282c1" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="8" data-item-id="21197619864" data-image-url="https://cf.shopee.com.br/file/br-11134201-820li-mqxcohw0hhqcb7">
+      <a class="media" href="https://s.shopee.com.br/5LEK4ju0Rq" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134201-820li-mqxcohw0hhqcb7" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 8/20</span>
+        <pre class="caption">Ilumina o cantinho e ainda cabe no bolso:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-59% OFF*
+
+*Kit 3 Lâmpada Luminaria Led Spot Sem Fio Controle Remoto*
+
+Tava R$ 70,44, agora só *R$ 28,88*
+
+⭐ 4.9  ·  🛍️ 990 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/5LEK4ju0Rq
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134201-820li-mqxcohw0hhqcb7" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="9" data-item-id="58255995295" data-image-url="https://cf.shopee.com.br/file/br-11134207-820m4-ml8q7249p62v1f">
+      <a class="media" href="https://s.shopee.com.br/9fMlxItI4G" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820m4-ml8q7249p62v1f" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 9/20</span>
+        <pre class="caption">Pra deixar seu cantinho mais aconchegante:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-59% OFF*
+
+*Abajur de Mesa Recarregável com Toque | 3 Modos de Luz e Controle Remoto para Quarto*
+
+De ~R$ 58,29~ por *R$ 23,90*
+
+⭐ 4.9  ·  🛍️ 918 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/9fMlxItI4G
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820m4-ml8q7249p62v1f" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="10" data-item-id="22892668599" data-image-url="https://cf.shopee.com.br/file/sg-11134201-7rbkc-lowk38d2foy045">
+      <a class="media" href="https://s.shopee.com.br/5LC1wAPUqe" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-7rbkc-lowk38d2foy045" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 10/20</span>
+        <pre class="caption">Ilumina o cantinho e ainda cabe no bolso:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-59% OFF*
+
+*Lâmpada Pétala Led 28w Luminária Decorativa*
+
+De ~R$ 33,66~ por *R$ 13,80*
+
+⭐ 4.8  ·  🛍️ 3433 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/5LC1wAPUqe
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-7rbkc-lowk38d2foy045" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="11" data-item-id="19197735852" data-image-url="https://cf.shopee.com.br/file/sg-11134201-8259q-mvlx6ejdfu9z2a">
+      <a class="media" href="https://s.shopee.com.br/3B98YcwOBu" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-8259q-mvlx6ejdfu9z2a" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Ferramentas &middot; 11/20</span>
+        <pre class="caption">Ferramenta boa facilita muito o dia a dia:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-58% OFF*
+
+*Jogo de Soquetes 46 Peças com Chave Catraca Bits e Maleta Kit de Ferramentas*
+
+Tava R$ 66,64, agora só *R$ 27,99*
+
+⭐ 4.7  ·  🛍️ 3257 vendidos  ·  🛠️ Ferramentas
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/3B98YcwOBu
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-8259q-mvlx6ejdfu9z2a" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="12" data-item-id="23092858185" data-image-url="https://cf.shopee.com.br/file/br-11134207-81z1k-me7kcdu7q3nn35">
+      <a class="media" href="https://s.shopee.com.br/40hgLSeO5I" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-me7kcdu7q3nn35" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 12/20</span>
+        <pre class="caption">Separei esse aqui pensando em quem ama uma pele bem cuidada:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-53% OFF*
+
+*Creme Clareador Caro Light IMPORTADO/ 300ml Lightning Beauty CREAM Feminino Axilas Virilha Joelhos Cotovelos Rosto*
+
+De ~R$ 99,98~ por *R$ 46,99*
+
+⭐ 4.8  ·  🛍️ 174 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/40hgLSeO5I
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81z1k-me7kcdu7q3nn35" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="13" data-item-id="58263538441" data-image-url="https://cf.shopee.com.br/file/br-11134207-820m3-mw9o644qmyv46a">
+      <a class="media" href="https://s.shopee.com.br/907e2Ku0pP" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820m3-mw9o644qmyv46a" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Ferramentas &middot; 13/20</span>
+        <pre class="caption">Ferramenta boa facilita muito o dia a dia:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-50% OFF*
+
+*Furadeira Parafusadeira De Impacto Sem Fio 21V 3 Funções Kit Completo Com Acessórios Profissionais*
+
+*R$ 180,99* _(de R$ 361,98)_
+
+⭐ 4.9  ·  🛍️ 189 vendidos  ·  🛠️ Ferramentas
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/907e2Ku0pP
+
+_Se ficar na dúvida, o preço pode voltar ao normal amanhã._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820m3-mw9o644qmyv46a" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="14" data-item-id="23493401178" data-image-url="https://cf.shopee.com.br/file/br-11134207-820lh-mr3491rg63no4b">
+      <a class="media" href="https://s.shopee.com.br/LnKQ389CA" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820lh-mr3491rg63no4b" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Ferramentas &middot; 14/20</span>
+        <pre class="caption">Pra deixar tudo mais fácil aí na sua casa:
+
+🛠️ VALE A PENA CONFERIR 🛠️
+📉 *-49% OFF*
+
+*Kit 3 em1 Bico Esguicho De Alta Pressão Para Torneira Mangueira Lavagem De Carros Moto Rega Jardim*
+
+De ~R$ 45,08~ por *R$ 22,99*
+
+⭐ 4.7  ·  🛍️ 1908 vendidos  ·  🛠️ Ferramentas
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/LnKQ389CA
+
+_Se ficar na dúvida, o preço pode voltar ao normal amanhã._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820lh-mr3491rg63no4b" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="15" data-item-id="58258886641" data-image-url="https://cf.shopee.com.br/file/br-11134207-820lu-mpc7cuxrjoxtc5">
+      <a class="media" href="https://s.shopee.com.br/1qccged4AP" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820lu-mpc7cuxrjoxtc5" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Ferramentas &middot; 15/20</span>
+        <pre class="caption">Pra deixar tudo mais fácil aí na sua casa:
+
+🛠️ ACHADINHO DO DIA 🛠️
+📉 *-46% OFF*
+
+*Caixa Organizadora 20 Divisórias Para Parafusos Pregos Buchas Chaves Ferramentas e Peças Pequenas*
+
+Tava R$ 60,19, agora só *R$ 32,50*
+
+⭐ 4.9  ·  🛍️ 543 vendidos  ·  🛠️ Ferramentas
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/1qccged4AP
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820lu-mpc7cuxrjoxtc5" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="16" data-item-id="21797728567" data-image-url="https://cf.shopee.com.br/file/sg-11134201-7req6-m8dk5gglfv7k20">
+      <a class="media" href="https://s.shopee.com.br/gSUW6ZJmA" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-7req6-m8dk5gglfv7k20" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Decoração de Casa &middot; 16/20</span>
+        <pre class="caption">Casa arrumada, mente mais leve — começa por aqui:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-76% OFF*
+
+*Arara 4/5 Andares Multiuso c/ Sapateira, Cabideiro e Suporte p/ Roupas, Tênis e Closet Quarto*
+
+Tava R$ 177,04, agora só *R$ 42,49*
+
+⭐ 4.8  ·  🛍️ 4661 vendidos  ·  🏠 Decoração de Casa
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/gSUW6ZJmA
+
+_Se ficar na dúvida, o preço pode voltar ao normal amanhã._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-7req6-m8dk5gglfv7k20" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="17" data-item-id="29993124923" data-image-url="https://cf.shopee.com.br/file/cn-11134207-820l4-miched095p8gad">
+      <a class="media" href="https://s.shopee.com.br/7AdszPJd97" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-miched095p8gad" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 17/20</span>
+        <pre class="caption">Detalhe pequeno, diferença grande no ambiente:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-75% OFF*
+
+*Luminária Spot Solar p/ Parede Kit 2-10 Unid Impermeável (IP65) Luz Branca Quente 6 8 ou 10 LEDs*
+
+Tava R$ 155,52, agora só *R$ 38,88*
+
+⭐ 4.7  ·  🛍️ 1090 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/7AdszPJd97
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/cn-11134207-820l4-miched095p8gad" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="18" data-item-id="42314791229" data-image-url="https://cf.shopee.com.br/file/cn-11134207-820l4-mgn3l0nr5o2582">
+      <a class="media" href="https://s.shopee.com.br/7AdulaW1DT" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-mgn3l0nr5o2582" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 18/20</span>
+        <pre class="caption">Uma luz certa muda todo o clima do ambiente:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-75% OFF*
+
+*Kit 2 a 10Luminária Arandela Solar 6/8/10LED Luz Branco Quente para Parede a Prova dágua Spot parede*
+
+*R$ 38,88* _(de R$ 155,52)_
+
+⭐ 4.7  ·  🛍️ 1530 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/7AdulaW1DT
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/cn-11134207-820l4-mgn3l0nr5o2582" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="19" data-item-id="58203349918" data-image-url="https://cf.shopee.com.br/file/br-11134207-81ztc-mjipn5aiikuef0">
+      <a class="media" href="https://s.shopee.com.br/9KkVyxzVAb" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mjipn5aiikuef0" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 19/20</span>
+        <pre class="caption">Achado pra completar o look com conforto:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-74% OFF*
+
+*Sandália Feminina Chinelos de Praia Com Enfeites Luxo Confortável Eva*
+
+Tava R$ 126,88, agora só *R$ 32,99*
+
+⭐ 4.9  ·  🛍️ 2256 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/9KkVyxzVAb
+
+_Se ficar na dúvida, o preço pode voltar ao normal amanhã._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81ztc-mjipn5aiikuef0" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="20" data-item-id="22194067684" data-image-url="https://cf.shopee.com.br/file/br-11134207-820lw-motxpxk6za4g13">
+      <a class="media" href="https://s.shopee.com.br/8VBNRNNrz5" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820lw-motxpxk6za4g13" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 20/20</span>
+        <pre class="caption">Pra quem vive em pé o dia todo, esse aqui ajuda:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-71% OFF*
+
+*Sandália Babuche Feminina Do 34 Ao 43 Envio Imediato Várias Cores Modelo Ortopédico e Macio*
+
+Tava R$ 99,97, agora só *R$ 28,99*
+
+⭐ 4.7  ·  🛍️ 1155 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/8VBNRNNrz5
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820lw-motxpxk6za4g13" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article></div>
+<script>
+var STORAGE_KEY = 'achadinhos_wpp_postados';
+
+function loadPosted(){
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; }
+  catch(e) { return {}; }
+}
+function savePosted(map){
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(map)); } catch(e) {}
+}
+function updateProgress(){
+  var total = document.querySelectorAll('.card').length;
+  var done = document.querySelectorAll('.card.done').length;
+  document.getElementById('progressLabel').textContent = done + ' de ' + total + ' já postados';
+  document.getElementById('progressFill').style.width = (total ? (done/total*100) : 0) + '%';
+}
+
+var posted = loadPosted();
+document.querySelectorAll('.card').forEach(function(card){
+  var id = card.getAttribute('data-item-id');
+  if (posted[id]) {
+    card.classList.add('done');
+    card.querySelector('.copy-btn').textContent = 'Copiar de novo';
+  }
+});
+updateProgress();
+
+async function fetchAsPngBlob(url){
+  var resp = await fetch(url, { mode: 'cors' });
+  var blob = await resp.blob();
+  var bitmap = await createImageBitmap(blob);
+  var canvas = document.createElement('canvas');
+  canvas.width = bitmap.width;
+  canvas.height = bitmap.height;
+  canvas.getContext('2d').drawImage(bitmap, 0, 0);
+  return new Promise(function(resolve){ canvas.toBlob(resolve, 'image/png'); });
+}
+
+document.querySelectorAll('.copy-img-btn').forEach(function(btn){
+  btn.addEventListener('click', async function(){
+    var card = btn.closest('.card');
+    var url = card.getAttribute('data-image-url');
+    var original = btn.textContent;
+    try{
+      var pngBlob = await fetchAsPngBlob(url);
+      await navigator.clipboard.write([new ClipboardItem({ 'image/png': pngBlob })]);
+      btn.textContent = 'Imagem copiada!';
+      btn.classList.add('copied');
+      setTimeout(function(){ btn.textContent = original; btn.classList.remove('copied'); }, 2000);
+    } catch(e){
+      btn.textContent = 'Não deu, abrindo...';
+      window.open(url, '_blank');
+      setTimeout(function(){ btn.textContent = original; }, 2500);
+    }
+  });
+});
+
+document.querySelectorAll('.copy-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var card = btn.closest('.card');
+    var id = card.getAttribute('data-item-id');
+    var text = card.querySelector('.caption').textContent;
+    navigator.clipboard.writeText(text).then(function(){
+      var original = card.classList.contains('done') ? 'Copiar de novo' : 'Copiar legenda';
+      btn.textContent = 'Copiado!';
+      btn.classList.add('copied');
+      card.classList.add('done');
+      posted[id] = Date.now();
+      savePosted(posted);
+      updateProgress();
+      setTimeout(function(){ btn.textContent = 'Copiar de novo'; btn.classList.remove('copied'); }, 2000);
+    });
+  });
+});
+
+document.querySelectorAll('.undo-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var card = btn.closest('.card');
+    var id = card.getAttribute('data-item-id');
+    delete posted[id];
+    savePosted(posted);
+    card.classList.remove('done');
+    card.querySelector('.copy-btn').textContent = 'Copiar legenda';
+    updateProgress();
+  });
+});
+</script>
+</body></html>
