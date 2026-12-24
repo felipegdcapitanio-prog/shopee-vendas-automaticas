@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Fila WhatsApp — 2026-12-24</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{ --paper:#FBF6F4; --ink:#2B1E22; --ink-soft:#6B585D; --line:#E9DBDD; --accent:#B23A63; --accent-strong:#8C2A4C; --ok:#3F7D5C; --ok-soft:#DCEEE3; }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,sans-serif; padding:24px; }
+  h1{ font-size:20px; margin:0 0 4px; }
+  p.sub{ color:var(--ink-soft); font-size:13.5px; margin:0 0 16px; }
+  .progress{ display:flex; align-items:center; gap:12px; margin:0 0 24px; max-width:1100px; }
+  .progress-bar{ flex:1; height:8px; background:var(--line); border-radius:99px; overflow:hidden; }
+  .progress-fill{ height:100%; width:0%; background:var(--ok); border-radius:99px; transition:width .3s ease; }
+  .progress-label{ font-size:13px; font-weight:700; color:var(--ink-soft); white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; max-width:1100px; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .card.done{ opacity:.5; }
+  .media{ display:block; position:relative; aspect-ratio:1/1; background:#f2eae8; cursor:pointer; }
+  .media img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .posted-badge{ display:none; position:absolute; top:10px; left:10px; background:var(--ok); color:#fff; font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:99px; }
+  .card.done .posted-badge{ display:inline-block; }
+  .body{ padding:14px 16px 16px; display:flex; flex-direction:column; gap:10px; }
+  .tag{ font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--accent-strong); }
+  .caption{ font-family:inherit; font-size:12.5px; white-space:pre-wrap; background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:10px; margin:0; max-height:220px; overflow-y:auto; }
+  .actions{ display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .copy-btn, .copy-img-btn{ font-family:inherit; font-size:13px; font-weight:700; padding:9px 14px; border-radius:8px; border:none; cursor:pointer; }
+  .copy-btn{ background:var(--accent); color:#fff; }
+  .copy-img-btn{ background:var(--accent-soft); color:var(--accent-strong); }
+  .copy-btn.copied, .copy-img-btn.copied{ background:var(--ok); color:#fff; }
+  .img-link{ font-size:12.5px; color:var(--accent-strong); }
+  .undo-btn{ display:none; font-family:inherit; font-size:12px; padding:6px 10px; border-radius:8px; border:1px solid var(--line); background:none; color:var(--ink-soft); cursor:pointer; }
+  .card.done .undo-btn{ display:inline-block; }
+</style></head>
+<body>
+  <h1>Fila de postagem — WhatsApp</h1>
+  <p class="sub">20 produtos. 1) Clica em "🖼️ Copiar imagem" — 2) cola direto no WhatsApp (Ctrl+V) — 3) clica em "Copiar legenda" e cola embaixo. Sem precisar baixar nem salvar nada na mão. A foto de cada card também é clicável e abre o produto na Shopee, pra conferir antes de postar. O card marca "✓ Postado" sozinho depois que você copiar — e continua marcado mesmo se a fila for atualizada de novo amanhã, então nunca fica em dúvida do que já foi postado.</p>
+  <div class="progress">
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+    <span class="progress-label" id="progressLabel">0 de 20 já postados</span>
+  </div>
+  <div class="grid">
+    <article class="card" data-index="1" data-item-id="19897499204" data-image-url="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65">
+      <a class="media" href="https://s.shopee.com.br/gSXezBmFG" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 1/20</span>
+        <pre class="caption">Um mimo pra pele que cabe no bolso:
+
+🧴 SEPARADINHO PRA VOCÊ 🧴
+📉 *-47% OFF*
+
+*Protetor Solar Facial com Cor Toque Seco FPS 50 Alta Proteção Efeito Natural Sunless Envio Imediato*
+
+De ~R$ 60,34~ por *R$ 31,98*
+
+⭐ 4.9  ·  🛍️ 1458 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/gSXezBmFG
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="2" data-item-id="19897499204" data-image-url="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65">
+      <a class="media" href="https://s.shopee.com.br/50baFMysk8" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Maquiagem &middot; 2/20</span>
+        <pre class="caption">Pra arrasar no make sem gastar uma fortuna:
+
+💄 SEPARADINHO PRA VOCÊ 💄
+📉 *-47% OFF*
+
+*Protetor Solar Facial com Cor Toque Seco FPS 50 Alta Proteção Efeito Natural Sunless Envio Imediato*
+
+De ~R$ 60,34~ por *R$ 31,98*
+
+⭐ 4.9  ·  🛍️ 1200 vendidos  ·  💄 Maquiagem
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/50baFMysk8
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820le-mw1ld5yb82yo65" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="3" data-item-id="58253347883" data-image-url="https://cf.shopee.com.br/file/br-11134207-81ztc-mjis59nbonib20">
+      <a class="media" href="https://s.shopee.com.br/2VssYjexUi" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mjis59nbonib20" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 3/20</span>
+        <pre class="caption">Pra quem vive em pé o dia todo, esse aqui ajuda:
+
+👟 ACHADINHO DO DIA 👟
+📉 *-47% OFF*
+
+*Bota Feminina Cano Curto Preta Salto Grosso Tratorada Confortável Moda Inverno*
+
+*R$ 47,90* _(de R$ 90,38)_
+
+⭐ 4.8  ·  🛍️ 878 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/2VssYjexUi
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81ztc-mjis59nbonib20" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="4" data-item-id="58205320938" data-image-url="https://cf.shopee.com.br/file/br-11134207-81zup-mksih9pltgxsed">
+      <a class="media" href="https://s.shopee.com.br/6L522ta9HD" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81zup-mksih9pltgxsed" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Moda Feminina &middot; 4/20</span>
+        <pre class="caption">Look novo com preço de amiga:
+
+👗 ACHADINHO DO DIA 👗
+📉 *-44% OFF*
+
+*Kit 3 T-Shirt Algodão 30.1 Comfort Confortavel Estilosa Baby Look Casual Básica Urbana*
+
+*R$ 49,99* _(de R$ 89,27)_
+
+⭐ 4.8  ·  🛍️ 3630 vendidos  ·  👗 Moda Feminina
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/6L522ta9HD
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81zup-mksih9pltgxsed" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="5" data-item-id="23494759005" data-image-url="https://cf.shopee.com.br/file/br-11134207-820le-mqq0z7tlwcg1ab">
+      <a class="media" href="https://s.shopee.com.br/20y08N98T4" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820le-mqq0z7tlwcg1ab" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Moda Feminina &middot; 5/20</span>
+        <pre class="caption">Look novo com preço de amiga:
+
+👗 ACHADINHO DO DIA 👗
+📉 *-40% OFF*
+
+*Camiseta Feminina Poderosas - Camisetão Levinho de Treino Algoão Premium*
+
+Tava R$ 33,17, agora só *R$ 19,90*
+
+⭐ 4.9  ·  🛍️ 3604 vendidos  ·  👗 Moda Feminina
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/20y08N98T4
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820le-mqq0z7tlwcg1ab" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="6" data-item-id="58269629179" data-image-url="https://cf.shopee.com.br/file/br-11134207-820m1-mtty6ka8az2a45">
+      <a class="media" href="https://s.shopee.com.br/5Aux1Fue7F" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820m1-mtty6ka8az2a45" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 6/20</span>
+        <pre class="caption">Rotina de skincare boa não precisa custar caro, olha só:
+
+🧴 ACHADINHO DO DIA 🧴
+📉 *-39% OFF*
+
+*Protetor Solar Facial Hidrabene FPS 60 Efeito Invisível Ácido Hialurônico Alistin Toque Seco 50g*
+
+*R$ 29,90* _(de R$ 49,02)_
+
+⭐ 4.9  ·  🛍️ 1639 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/5Aux1Fue7F
+
+_Se ficar na dúvida, o preço pode voltar ao normal amanhã._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820m1-mtty6ka8az2a45" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="7" data-item-id="27592909026" data-image-url="https://cf.shopee.com.br/file/sg-11134201-8258c-mfteoras61ak51">
+      <a class="media" href="https://s.shopee.com.br/4VdyW42or6" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-8258c-mfteoras61ak51" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Beleza &amp; Skincare &middot; 7/20</span>
+        <pre class="caption">Não custa nada testar, o preço tá um convite:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-67% OFF*
+
+*30ml Creme Anti-Envelhecimento para Mãos Hidratante Clareador de Pele 3FHC*
+
+Tava R$ 36,36, agora só *R$ 12,00*
+
+⭐ 4.8  ·  🛍️ 468 vendidos  ·  🧴 Beleza &amp; Skincare
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/4VdyW42or6
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-8258c-mfteoras61ak51" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="8" data-item-id="58219734501" data-image-url="https://cf.shopee.com.br/file/br-11134207-820md-mtxu41ez5k3mc4">
+      <a class="media" href="https://s.shopee.com.br/1qebW5ngpd" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820md-mtxu41ez5k3mc4" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Decoração de Casa &middot; 8/20</span>
+        <pre class="caption">Um toque a mais no cantinho que você mais gosta:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-67% OFF*
+
+*Kit 3 Quadros Decorativos Leão Religioso Salmos 23 e 91 Sala Quarto*
+
+De ~R$ 60,30~ por *R$ 19,90*
+
+⭐ 4.8  ·  🛍️ 1514 vendidos  ·  🏠 Decoração de Casa
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/1qebW5ngpd
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820md-mtxu41ez5k3mc4" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="9" data-item-id="58270614501" data-image-url="https://cf.shopee.com.br/file/br-11134207-820me-muczzbyz84jka2">
+      <a class="media" href="https://s.shopee.com.br/qluiQCLiP" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820me-muczzbyz84jka2" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Decoração de Casa &middot; 9/20</span>
+        <pre class="caption">Casa arrumada, mente mais leve — começa por aqui:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-66% OFF*
+
+*Organizador de sacolas de compras Bolsa Plástico Para Armazenamento De Sacolas De Cozinha Com Gancho*
+
+Tava R$ 35,26, agora só *R$ 11,99*
+
+⭐ 4.5  ·  🛍️ 4208 vendidos  ·  🏠 Decoração de Casa
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/qluiQCLiP
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820me-muczzbyz84jka2" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="10" data-item-id="22499665141" data-image-url="https://cf.shopee.com.br/file/br-11134207-820l6-msof19nevu2tb3">
+      <a class="media" href="https://s.shopee.com.br/5AtVa0eQlr" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820l6-msof19nevu2tb3" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 10/20</span>
+        <pre class="caption">Pra deixar seu cantinho mais aconchegante:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-64% OFF*
+
+*Fita LED 2835 5m 12V 120 LEDs/m Kit 1 ao 3 – 3000K 4000K 6500K Com ou Sem Fonte*
+
+*R$ 17,80* _(de R$ 49,44)_
+
+⭐ 4.9  ·  🛍️ 2112 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/5AtVa0eQlr
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820l6-msof19nevu2tb3" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="11" data-item-id="58217594272" data-image-url="https://cf.shopee.com.br/file/br-11134207-820m3-msq8pkzcrgg7b0">
+      <a class="media" href="https://s.shopee.com.br/8po4silqb9" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820m3-msq8pkzcrgg7b0" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Ferramentas &middot; 11/20</span>
+        <pre class="caption">Aquele item que você vai usar toda semana:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-63% OFF*
+
+*Parafusadeira Furadeira de Impacto 60V Brushless  Nakasaki 55Nm Profissional + Maleta*
+
+Tava R$ 378,35, agora só *R$ 139,99*
+
+⭐ 4.9  ·  🛍️ 2094 vendidos  ·  🛠️ Ferramentas
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/8po4silqb9
+
+_Depois não diz que não avisei 👀_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820m3-msq8pkzcrgg7b0" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="12" data-item-id="21198500201" data-image-url="https://cf.shopee.com.br/file/br-11134207-7r98o-luuq3zcaz9lx47">
+      <a class="media" href="https://s.shopee.com.br/A00GCaJ6rA" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-luuq3zcaz9lx47" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Decoração de Casa &middot; 12/20</span>
+        <pre class="caption">Um toque a mais no cantinho que você mais gosta:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-61% OFF*
+
+*cortina blackout com voil forro 6,00 x 2,70 metros para quarto sala e decoração casa blecaute*
+
+De ~R$ 121,13~ por *R$ 47,24*
+
+⭐ 4.8  ·  🛍️ 1470 vendidos  ·  🏠 Decoração de Casa
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/A00GCaJ6rA
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-7r98o-luuq3zcaz9lx47" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="13" data-item-id="23699354590" data-image-url="https://cf.shopee.com.br/file/br-11134207-81zu8-ml3h6soz65fke2">
+      <a class="media" href="https://s.shopee.com.br/Lpe7TjrHp" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81zu8-ml3h6soz65fke2" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Calçados &middot; 13/20</span>
+        <pre class="caption">Aquele calçado que dá pra usar com tudo:
+
+🚨 DESCONTÃO DO DIA 🚨
+📉 *-57% OFF*
+
+*Tênis Masculino Casual Branco Dia a Dia Confortável Premium | Promoção*
+
+Tava R$ 90,47, agora só *R$ 38,90*
+
+⭐ 4.8  ·  🛍️ 4444 vendidos  ·  👟 Calçados
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/Lpe7TjrHp
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81zu8-ml3h6soz65fke2" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="14" data-item-id="58106275837" data-image-url="https://cf.shopee.com.br/file/sg-11134201-8262m-mkvbq9cby80046">
+      <a class="media" href="https://s.shopee.com.br/40gY30wSa9" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-8262m-mkvbq9cby80046" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Moda Feminina &middot; 14/20</span>
+        <pre class="caption">Pra renovar o guarda-roupa sem culpa no cartão:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-52% OFF*
+
+*Vestido Acinturado Longo Feminino Tomara Que Caia Verão Tropical Floral + Coqueiro*
+
+Tava R$ 100,00, agora só *R$ 48,00*
+
+⭐ 4.9  ·  🛍️ 1837 vendidos  ·  👗 Moda Feminina
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/40gY30wSa9
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-8262m-mkvbq9cby80046" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="15" data-item-id="58260460392" data-image-url="https://cf.shopee.com.br/file/br-11134207-820lg-mo43lb7xnnk066">
+      <a class="media" href="https://s.shopee.com.br/70KNyKEjm9" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820lg-mo43lb7xnnk066" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Decoração de Casa &middot; 15/20</span>
+        <pre class="caption">Se você ama enfeitar os cantinhos de casa, olha isso:
+
+💥 PREÇO IMPERDÍVEL 💥
+📉 *-52% OFF*
+
+*Kit 3 Quadros Decorativos Flores Brancas e Douradas Luxo Moderno MDF 3mm*
+
+De ~R$ 30,75~ por *R$ 14,76*
+
+⭐ 4.7  ·  🛍️ 883 vendidos  ·  🏠 Decoração de Casa
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/70KNyKEjm9
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820lg-mo43lb7xnnk066" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="16" data-item-id="22492810296" data-image-url="https://cf.shopee.com.br/file/br-11134207-820l8-mty8iyzivta833">
+      <a class="media" href="https://s.shopee.com.br/2gC7UXnWx1" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820l8-mty8iyzivta833" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Decoração de Casa &middot; 16/20</span>
+        <pre class="caption">Um toque a mais no cantinho que você mais gosta:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-52% OFF*
+
+*Tapete Passadeira 2,00 x 0,60 Corredor Quarto Sala Beira de Cama Felpudo Peludo*
+
+Tava R$ 60,00, agora só *R$ 28,80*
+
+⭐ 4.8  ·  🛍️ 1680 vendidos  ·  🏠 Decoração de Casa
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/2gC7UXnWx1
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820l8-mty8iyzivta833" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="17" data-item-id="22397665281" data-image-url="https://cf.shopee.com.br/file/br-11134207-81z1k-mh8297hzzpq814">
+      <a class="media" href="https://s.shopee.com.br/8fTtu7Syzd" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mh8297hzzpq814" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Ferramentas &middot; 17/20</span>
+        <pre class="caption">Pra deixar tudo mais fácil aí na sua casa:
+
+🔥 OFERTA RELÂMPAGO 🔥
+📉 *-52% OFF*
+
+*Mini Esmerilhadeira Lixadeira Elétrica Sem Fio Bivolt 110v/220v 2 Baterias 12V Com Maleta*
+
+De ~R$ 197,90~ por *R$ 94,99*
+
+⭐ 4.8  ·  🛍️ 837 vendidos  ·  🛠️ Ferramentas
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/8fTtu7Syzd
+
+_Enquanto durar o estoque, vale a pena garantir._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81z1k-mh8297hzzpq814" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="18" data-item-id="22494527451" data-image-url="https://cf.shopee.com.br/file/br-11134207-820l6-musw9r7w3gu99b">
+      <a class="media" href="https://s.shopee.com.br/AUwWnY77tE" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-820l6-musw9r7w3gu99b" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Iluminação &middot; 18/20</span>
+        <pre class="caption">Ilumina o cantinho e ainda cabe no bolso:
+
+💡 VALE A PENA CONFERIR 💡
+📉 *-48% OFF*
+
+*(110V-220V) 114W  Lustre Pendente Moderno Led Dourado 3 Anéis 3 Cores Luxo Para Sala De Jantar E Estar*
+
+Tava R$ 298,06, agora só *R$ 154,99*
+
+⭐ 4.9  ·  🛍️ 962 vendidos  ·  💡 Iluminação
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/AUwWnY77tE
+
+_Esse tipo de oferta não dura muito, viu?_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-820l6-musw9r7w3gu99b" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="19" data-item-id="22894279136" data-image-url="https://cf.shopee.com.br/file/sg-11134201-7rdxz-mcv6n4v1vocg8c">
+      <a class="media" href="https://s.shopee.com.br/1VzUaDAO3d" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdxz-mcv6n4v1vocg8c" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Moda Feminina &middot; 19/20</span>
+        <pre class="caption">Trocar de visual não precisa pesar no bolso:
+
+👗 VALE A PENA CONFERIR 👗
+📉 *-44% OFF*
+
+*Conjunto Feminino de Academia Calça Legging + Top com Alta Compressão e Zero Transparência*
+
+*R$ 49,90* _(de R$ 89,11)_
+
+⭐ 4.9  ·  🛍️ 3452 vendidos  ·  👗 Moda Feminina
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/1VzUaDAO3d
+
+_Corre que costuma esgotar rápido!_</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/sg-11134201-7rdxz-mcv6n4v1vocg8c" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article>
+    <article class="card" data-index="20" data-item-id="22896808267" data-image-url="https://cf.shopee.com.br/file/br-11134207-81z1k-mg42uf48l1qdc4">
+      <a class="media" href="https://s.shopee.com.br/6AliBIYdJx" target="_blank" rel="noopener" title="Abrir o produto na Shopee"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mg42uf48l1qdc4" alt="" loading="lazy"><span class="posted-badge">✓ Postado</span></a>
+      <div class="body">
+        <span class="tag">Decoração de Casa &middot; 20/20</span>
+        <pre class="caption">Casa arrumada, mente mais leve — começa por aqui:
+
+🏠 ACHADINHO DO DIA 🏠
+📉 *-43% OFF*
+
+*Cortina Blackout Painel com Velcro Corta Luz Sala Quarto Cozinha Janela Sem Furar Parede Fácil Instalar Várias Cores*
+
+Tava R$ 52,46, agora só *R$ 29,90*
+
+⭐ 4.8  ·  🛍️ 1118 vendidos  ·  🏠 Decoração de Casa
+
+👉 *Garanta o seu aqui:*
+https://s.shopee.com.br/6AliBIYdJx
+
+_Se ficar na dúvida, o preço pode voltar ao normal amanhã._</pre>
+        <div class="actions">
+          <button class="copy-img-btn">🖼️ Copiar imagem</button>
+          <button class="copy-btn">Copiar legenda</button>
+          <a class="img-link" href="https://cf.shopee.com.br/file/br-11134207-81z1k-mg42uf48l1qdc4" target="_blank" rel="noopener">Baixar imagem</a>
+          <button class="undo-btn" title="Marcar como não postado de novo">desfazer</button>
+        </div>
+      </div>
+    </article></div>
+<script>
+var STORAGE_KEY = 'achadinhos_wpp_postados';
+
+function loadPosted(){
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {}; }
+  catch(e) { return {}; }
+}
+function savePosted(map){
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(map)); } catch(e) {}
+}
+function updateProgress(){
+  var total = document.querySelectorAll('.card').length;
+  var done = document.querySelectorAll('.card.done').length;
+  document.getElementById('progressLabel').textContent = done + ' de ' + total + ' já postados';
+  document.getElementById('progressFill').style.width = (total ? (done/total*100) : 0) + '%';
+}
+
+var posted = loadPosted();
+document.querySelectorAll('.card').forEach(function(card){
+  var id = card.getAttribute('data-item-id');
+  if (posted[id]) {
+    card.classList.add('done');
+    card.querySelector('.copy-btn').textContent = 'Copiar de novo';
+  }
+});
+updateProgress();
+
+async function fetchAsPngBlob(url){
+  var resp = await fetch(url, { mode: 'cors' });
+  var blob = await resp.blob();
+  var bitmap = await createImageBitmap(blob);
+  var canvas = document.createElement('canvas');
+  canvas.width = bitmap.width;
+  canvas.height = bitmap.height;
+  canvas.getContext('2d').drawImage(bitmap, 0, 0);
+  return new Promise(function(resolve){ canvas.toBlob(resolve, 'image/png'); });
+}
+
+document.querySelectorAll('.copy-img-btn').forEach(function(btn){
+  btn.addEventListener('click', async function(){
+    var card = btn.closest('.card');
+    var url = card.getAttribute('data-image-url');
+    var original = btn.textContent;
+    try{
+      var pngBlob = await fetchAsPngBlob(url);
+      await navigator.clipboard.write([new ClipboardItem({ 'image/png': pngBlob })]);
+      btn.textContent = 'Imagem copiada!';
+      btn.classList.add('copied');
+      setTimeout(function(){ btn.textContent = original; btn.classList.remove('copied'); }, 2000);
+    } catch(e){
+      btn.textContent = 'Não deu, abrindo...';
+      window.open(url, '_blank');
+      setTimeout(function(){ btn.textContent = original; }, 2500);
+    }
+  });
+});
+
+document.querySelectorAll('.copy-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var card = btn.closest('.card');
+    var id = card.getAttribute('data-item-id');
+    var text = card.querySelector('.caption').textContent;
+    navigator.clipboard.writeText(text).then(function(){
+      var original = card.classList.contains('done') ? 'Copiar de novo' : 'Copiar legenda';
+      btn.textContent = 'Copiado!';
+      btn.classList.add('copied');
+      card.classList.add('done');
+      posted[id] = Date.now();
+      savePosted(posted);
+      updateProgress();
+      setTimeout(function(){ btn.textContent = 'Copiar de novo'; btn.classList.remove('copied'); }, 2000);
+    });
+  });
+});
+
+document.querySelectorAll('.undo-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var card = btn.closest('.card');
+    var id = card.getAttribute('data-item-id');
+    delete posted[id];
+    savePosted(posted);
+    card.classList.remove('done');
+    card.querySelector('.copy-btn').textContent = 'Copiar legenda';
+    updateProgress();
+  });
+});
+</script>
+</body></html>
