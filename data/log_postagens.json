@@ -163480,5 +163480,16 @@
     "itemId": 22195089880,
     "ok": true,
     "ts": 1798814436
+  },
+  {
+    "itemId": 43379191657,
+    "ok": false,
+    "error": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: failed to get HTTP URL content\"}",
+    "ts": 1798815020
+  },
+  {
+    "itemId": 23094877853,
+    "ok": true,
+    "ts": 1798815023
   }
 ]
