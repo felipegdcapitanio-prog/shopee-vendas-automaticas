@@ -1,7 +1,7 @@
 {
-  "checked_at": 1798888477,
-  "last_post_ts": 1798843232,
-  "minutes_since_last_post": 754.1,
-  "status": "alerta",
+  "checked_at": 1798913239,
+  "last_post_ts": 1798911933,
+  "minutes_since_last_post": 21.8,
+  "status": "ok",
   "threshold_minutes": 45
 }
